@@ -1,0 +1,19 @@
+{
+  "name": "Agent Cyber Hash Ice",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Decryption operations.",
+  "image": "00641.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 84
+    }
+  ]
+}

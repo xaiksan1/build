@@ -1,0 +1,37 @@
+{
+  "name": "Agent Infernal Hunter of Critique and Refine",
+  "description": "Systematic review and improvement of drafts. Enhanced with compareArrays visualization, Response routing, and deprecation_warning_extract analysis.",
+  "image": "./images/00833.png",
+  "external_url": "https://nosferatu-arena.com/agent/833",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 86
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 97
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "COR002_EXP_077",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 833
+  }
+}

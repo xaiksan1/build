@@ -1,0 +1,37 @@
+{
+  "name": "Agent Blood Stalker Cloud",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Forging operations.",
+  "image": "./images/01100.png",
+  "external_url": "https://nosferatu-arena.com/agent/1100",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 77
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1100",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1100
+  }
+}

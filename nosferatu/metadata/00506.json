@@ -1,0 +1,37 @@
+{
+  "name": "Agent Astral Spectre of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with loadImage visualization, from_pyfile routing, and performance_metrics_extract analysis.",
+  "image": "./images/00506.png",
+  "external_url": "https://nosferatu-arena.com/agent/506",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 89
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 95
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 84
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_002",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 506
+  }
+}

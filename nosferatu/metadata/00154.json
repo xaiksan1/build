@@ -1,0 +1,37 @@
+{
+  "name": "Agent Fluid Blade of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with isPointInRectangle visualization, View routing, and changelog_extract analysis.",
+  "image": "./images/00154.png",
+  "external_url": "https://nosferatu-arena.com/agent/154",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 89
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 95
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 84
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_154",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 154
+  }
+}

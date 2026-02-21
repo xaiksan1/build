@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neon Specter Matrix",
+  "description": "Manipulates the flow of information for the clan. Specialized in Forging operations.",
+  "image": "./images/00474.png",
+  "external_url": "https://nosferatu-arena.com/agent/474",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 71
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 91
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0474",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 474
+  }
+}

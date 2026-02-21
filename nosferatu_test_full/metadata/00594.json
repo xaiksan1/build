@@ -1,0 +1,37 @@
+{
+  "name": "Agent Binary Oracle Hub",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Assault operations.",
+  "image": "./images/00594.png",
+  "external_url": "https://nosferatu-arena.com/agent/594",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 82
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0594",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 594
+  }
+}

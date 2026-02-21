@@ -1,0 +1,37 @@
+{
+  "name": "Agent One Matrix of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with generateId visualization, Response routing, and iso_27001_compliance_check analysis.",
+  "image": "./images/00199.png",
+  "external_url": "https://nosferatu-arena.com/agent/199",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 74
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 96
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 89
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_199",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 199
+  }
+}

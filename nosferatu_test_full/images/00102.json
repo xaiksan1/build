@@ -1,0 +1,19 @@
+{
+  "name": "Agent Alpha Wraith Grid",
+  "description": "Manipulates the flow of information for the clan. Specialized in Stealth operations.",
+  "image": "00102.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 80
+    }
+  ]
+}

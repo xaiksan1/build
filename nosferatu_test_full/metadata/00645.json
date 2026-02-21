@@ -1,0 +1,37 @@
+{
+  "name": "Agent Digital Weaver Drive",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Defense operations.",
+  "image": "./images/00645.png",
+  "external_url": "https://nosferatu-arena.com/agent/645",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 94
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 89
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 89
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0645",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 645
+  }
+}

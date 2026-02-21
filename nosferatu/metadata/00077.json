@@ -1,0 +1,37 @@
+{
+  "name": "Agent Echo Scribe of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with applyShadow visualization, send_file routing, and recursive_ingestion analysis.",
+  "image": "./images/00077.png",
+  "external_url": "https://nosferatu-arena.com/agent/77",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 72
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_077",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 77
+  }
+}

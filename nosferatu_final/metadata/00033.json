@@ -1,0 +1,37 @@
+{
+  "name": "Agent Pre-mortem Analysis",
+  "description": "Imagine future failure then work backwards to prevent it - powerful technique for risk mitigation before major launches",
+  "image": "./images/00033.png",
+  "external_url": "https://nosferatu-arena.com/agent/33",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Type",
+      "value": ""
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 81
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 95
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 86
+    }
+  ],
+  "properties": {
+    "method_id": "Pre-mortem Analysis",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 33
+  }
+}

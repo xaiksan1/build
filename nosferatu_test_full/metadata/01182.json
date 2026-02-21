@@ -1,0 +1,37 @@
+{
+  "name": "Agent Flux Drifter Socket",
+  "description": "Executes silent operations in the digital shadows. Specialized in Analysis operations.",
+  "image": "./images/01182.png",
+  "external_url": "https://nosferatu-arena.com/agent/1182",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 73
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1182",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1182
+  }
+}

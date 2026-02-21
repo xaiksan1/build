@@ -1,0 +1,37 @@
+{
+  "name": "Agent Unreliable Narrator Mode",
+  "description": "Question assumptions and biases by adopting skeptical perspective - crucial for detecting hidden agendas and finding balanced truth",
+  "image": "./images/01231.png",
+  "external_url": "https://nosferatu-arena.com/agent/1231",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "narrative"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "narrative"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 88
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 83
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "6a643b63-e71a-4058-9df0-aa17366b131f",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1231
+  }
+}

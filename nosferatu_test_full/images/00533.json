@@ -1,0 +1,19 @@
+{
+  "name": "Agent Techno Miner Storm",
+  "description": "Executes silent operations in the digital shadows. Specialized in Assault operations.",
+  "image": "00533.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 91
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Astral Key of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with deepCopy visualization, cookie_secure routing, and depth_limited_ingest analysis.",
+  "image": "./images/00652.png",
+  "external_url": "https://nosferatu-arena.com/agent/652",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 95
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 99
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 97
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_148",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 652
+  }
+}

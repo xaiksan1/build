@@ -1,0 +1,37 @@
+{
+  "name": "Agent Static Vector of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with calculateBounds visualization, request_started routing, and deprecation_warning_extract analysis.",
+  "image": "./images/00589.png",
+  "external_url": "https://nosferatu-arena.com/agent/589",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 80
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_085",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 589
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Kinetic Wraith of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with deepCopy visualization, template_filter routing, and python_version_extract analysis.",
+  "image": "./images/00435.png",
+  "external_url": "https://nosferatu-arena.com/agent/435",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 83
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 99
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_183",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 435
+  }
+}

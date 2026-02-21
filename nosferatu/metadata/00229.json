@@ -1,0 +1,37 @@
+{
+  "name": "Agent Fluid Wraith of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with wrapText visualization, before_view routing, and tracing_config_extract analysis.",
+  "image": "./images/00229.png",
+  "external_url": "https://nosferatu-arena.com/agent/229",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 77
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 95
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_229",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 229
+  }
+}

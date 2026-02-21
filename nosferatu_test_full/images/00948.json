@@ -1,0 +1,19 @@
+{
+  "name": "Agent Neural Weaver Flow",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Synthesis operations.",
+  "image": "00948.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 80
+    }
+  ]
+}

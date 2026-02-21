@@ -1,0 +1,37 @@
+{
+  "name": "Agent Flux Hacker Shell",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Assault operations.",
+  "image": "./images/00788.png",
+  "external_url": "https://nosferatu-arena.com/agent/788",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 72
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0788",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 788
+  }
+}

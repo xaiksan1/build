@@ -1,0 +1,37 @@
+{
+  "name": "Agent Future Slayer Logic",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Trading operations.",
+  "image": "./images/00519.png",
+  "external_url": "https://nosferatu-arena.com/agent/519",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 82
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0519",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 519
+  }
+}

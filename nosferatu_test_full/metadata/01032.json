@@ -1,0 +1,37 @@
+{
+  "name": "Agent Cyber Specter Protocol",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Stealth operations.",
+  "image": "./images/01032.png",
+  "external_url": "https://nosferatu-arena.com/agent/1032",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 74
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1032",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1032
+  }
+}

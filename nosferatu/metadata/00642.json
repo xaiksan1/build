@@ -1,0 +1,37 @@
+{
+  "name": "Agent Astral Sentinel of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with saveToJSON visualization, session_permanent routing, and branch_specific_ingest analysis.",
+  "image": "./images/00642.png",
+  "external_url": "https://nosferatu-arena.com/agent/642",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 83
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_138",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 642
+  }
+}

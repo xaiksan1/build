@@ -1,0 +1,19 @@
+{
+  "name": "Agent Neon Ninja Pipe",
+  "description": "Harvests energy from forgotten server farms. Specialized in Defense operations.",
+  "image": "00616.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 84
+    }
+  ]
+}

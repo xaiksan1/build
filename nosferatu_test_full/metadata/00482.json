@@ -1,0 +1,37 @@
+{
+  "name": "Agent Techno Slayer Storm",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Encryption operations.",
+  "image": "./images/00482.png",
+  "external_url": "https://nosferatu-arena.com/agent/482",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 83
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0482",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 482
+  }
+}

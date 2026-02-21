@@ -1,0 +1,19 @@
+{
+  "name": "Agent Gothic Weaver Rain",
+  "description": "Harvests energy from forgotten server farms. Specialized in Decryption operations.",
+  "image": "00669.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 93
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Agent Omega Oracle Grid",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Decryption operations.",
+  "image": "01142.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 82
+    }
+  ]
+}

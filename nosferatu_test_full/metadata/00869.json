@@ -1,0 +1,37 @@
+{
+  "name": "Agent Plasma Asset Mist",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Defense operations.",
+  "image": "./images/00869.png",
+  "external_url": "https://nosferatu-arena.com/agent/869",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 92
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0869",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 869
+  }
+}

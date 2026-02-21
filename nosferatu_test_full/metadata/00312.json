@@ -1,0 +1,37 @@
+{
+  "name": "Agent Iron Specter Mist",
+  "description": "Executes silent operations in the digital shadows. Specialized in Defense operations.",
+  "image": "./images/00312.png",
+  "external_url": "https://nosferatu-arena.com/agent/312",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 85
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 85
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 85
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0312",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 312
+  }
+}

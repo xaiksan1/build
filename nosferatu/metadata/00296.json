@@ -1,0 +1,37 @@
+{
+  "name": "Agent Fluid Core of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with loadImage visualization, register_blueprint routing, and hardcoded_credential_detect analysis.",
+  "image": "./images/00296.png",
+  "external_url": "https://nosferatu-arena.com/agent/296",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 80
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 99
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_044",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 296
+  }
+}

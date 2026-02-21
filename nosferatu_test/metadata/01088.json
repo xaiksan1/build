@@ -1,0 +1,37 @@
+{
+  "name": "Agent Peer Review Simulation",
+  "description": "Apply rigorous academic evaluation standards - ensures quality through methodology review and critical assessment",
+  "image": "./images/01088.png",
+  "external_url": "https://nosferatu-arena.com/agent/1088",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "scientific"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "scientific"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 88
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 99
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "8ae41f10-c80b-40bc-bfb8-90a821d1544f",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1088
+  }
+}

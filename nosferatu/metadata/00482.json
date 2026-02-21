@@ -1,0 +1,37 @@
+{
+  "name": "Agent Void Guardian of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with editTextElement visualization, Flask routing, and ruby_version_extract analysis.",
+  "image": "./images/00482.png",
+  "external_url": "https://nosferatu-arena.com/agent/482",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 94
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 97
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 84
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_230",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 482
+  }
+}

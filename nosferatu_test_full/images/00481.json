@@ -1,0 +1,19 @@
+{
+  "name": "Agent Cyber Vampire Data",
+  "description": "Manipulates the flow of information for the clan. Specialized in Defense operations.",
+  "image": "00481.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 88
+    }
+  ]
+}

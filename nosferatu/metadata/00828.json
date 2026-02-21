@@ -1,0 +1,37 @@
+{
+  "name": "Agent Flux Avatar of Critique and Refine",
+  "description": "Systematic review and improvement of drafts. Enhanced with getDistance visualization, render_template_string routing, and dead_code_detection analysis.",
+  "image": "./images/00828.png",
+  "external_url": "https://nosferatu-arena.com/agent/828",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 94
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 99
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 99
+    }
+  ],
+  "properties": {
+    "method_id": "COR002_EXP_072",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 828
+  }
+}

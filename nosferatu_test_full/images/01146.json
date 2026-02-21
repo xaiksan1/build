@@ -1,0 +1,19 @@
+{
+  "name": "Agent Gothic Hash Storm",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Mining operations.",
+  "image": "01146.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 93
+    }
+  ]
+}

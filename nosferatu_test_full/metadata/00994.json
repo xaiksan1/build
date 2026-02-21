@@ -1,0 +1,37 @@
+{
+  "name": "Agent Crimson Miner Pipe",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Synthesis operations.",
+  "image": "./images/00994.png",
+  "external_url": "https://nosferatu-arena.com/agent/994",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 85
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 90
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0994",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 994
+  }
+}

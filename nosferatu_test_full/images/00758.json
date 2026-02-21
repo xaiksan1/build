@@ -1,0 +1,19 @@
+{
+  "name": "Agent Ghost Slayer Logic",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Decryption operations.",
+  "image": "00758.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 88
+    }
+  ]
+}

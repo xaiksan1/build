@@ -1,0 +1,19 @@
+{
+  "name": "Agent Obsidian Asset Matrix",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Encryption operations.",
+  "image": "00703.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 88
+    }
+  ]
+}

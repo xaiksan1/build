@@ -1,0 +1,37 @@
+{
+  "name": "Agent Lucid Ghost of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with selectElements visualization, blueprint_route routing, and ensure_git analysis.",
+  "image": "./images/00279.png",
+  "external_url": "https://nosferatu-arena.com/agent/279",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 83
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 95
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_027",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 279
+  }
+}

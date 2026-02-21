@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neural Lich Cloud",
+  "description": "Manipulates the flow of information for the clan. Specialized in Holding operations.",
+  "image": "./images/01232.png",
+  "external_url": "https://nosferatu-arena.com/agent/1232",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 77
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 87
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1232",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1232
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Digital Coder Shell",
+  "description": "Manipulates the flow of information for the clan. Specialized in Stealth operations.",
+  "image": "./images/01201.png",
+  "external_url": "https://nosferatu-arena.com/agent/1201",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 76
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 86
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 86
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1201",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1201
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Agent Echo Block Cloud",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Holding operations.",
+  "image": "00489.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 82
+    }
+  ]
+}

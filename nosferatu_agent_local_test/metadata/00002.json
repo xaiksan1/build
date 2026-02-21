@@ -1,0 +1,63 @@
+{
+  "name": "Agent NOSFERATU-FIN-010",
+  "description": "A methodical creature who transforms raw chaos into 500+ perfect reports. Each one extracts a different angle of the truth.",
+  "image": "/home/ichigo/alexandria/anima-mundi/defense/alexandria-core/build/nosferatu_agent_local_test/images/00002.png",
+  "external_url": "https://nosferatu-nfts.example.com/agent/2",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Data Vampire"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Data Extraction"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 93,
+      "max_value": 100
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94,
+      "max_value": 100
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 98,
+      "max_value": 100
+    },
+    {
+      "trait_type": "Aggression",
+      "value": 88,
+      "max_value": 100
+    },
+    {
+      "trait_type": "Stealth",
+      "value": 93,
+      "max_value": 100
+    },
+    {
+      "trait_type": "Power",
+      "value": 98,
+      "max_value": 100
+    }
+  ],
+  "properties": {
+    "rarity": "Rare",
+    "abilities": [
+      "Data Extraction",
+      "Nocturnal Hunting"
+    ],
+    "price_eth": 0.1,
+    "max_supply": 200,
+    "method_id": "NOSFERATU-FIN-010",
+    "collection": "SUPER-AGENTS NOSFERATU: Data Extraction Masters",
+    "edition": 2,
+    "created_at": "2025-11-19T07:15:11.483580"
+  }
+}

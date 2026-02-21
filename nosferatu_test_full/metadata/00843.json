@@ -1,0 +1,37 @@
+{
+  "name": "Agent Void Key Code",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Infiltration operations.",
+  "image": "./images/00843.png",
+  "external_url": "https://nosferatu-arena.com/agent/843",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 83
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0843",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 843
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Giga Spirit of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with groupElements visualization, send_file routing, and repo_validation analysis.",
+  "image": "./images/00290.png",
+  "external_url": "https://nosferatu-arena.com/agent/290",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 83
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 88
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_038",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 290
+  }
+}

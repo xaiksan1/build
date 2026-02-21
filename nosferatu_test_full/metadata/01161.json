@@ -1,0 +1,37 @@
+{
+  "name": "Agent Zero Mage Stream",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Analysis operations.",
+  "image": "./images/01161.png",
+  "external_url": "https://nosferatu-arena.com/agent/1161",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 86
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 86
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1161",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1161
+  }
+}

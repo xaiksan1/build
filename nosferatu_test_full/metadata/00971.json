@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neon Mage Stream",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Analysis operations.",
+  "image": "./images/00971.png",
+  "external_url": "https://nosferatu-arena.com/agent/971",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 84
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 95
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 89
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0971",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 971
+  }
+}

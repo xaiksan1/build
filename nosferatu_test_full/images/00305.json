@@ -1,0 +1,19 @@
+{
+  "name": "Agent Future Miner Drive",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Assault operations.",
+  "image": "00305.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 84
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Blood Walker Nexus",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Defense operations.",
+  "image": "./images/00033.png",
+  "external_url": "https://nosferatu-arena.com/agent/33",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 70
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 90
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "EPIC-0033",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 33
+  }
+}

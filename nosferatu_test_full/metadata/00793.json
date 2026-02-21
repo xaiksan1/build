@@ -1,0 +1,37 @@
+{
+  "name": "Agent Ancient Drifter Cloud",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Trading operations.",
+  "image": "./images/00793.png",
+  "external_url": "https://nosferatu-arena.com/agent/793",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 94
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 84
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 84
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0793",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 793
+  }
+}

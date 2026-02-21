@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neural Sentinel Kernel",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Assault operations.",
+  "image": "./images/00668.png",
+  "external_url": "https://nosferatu-arena.com/agent/668",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 80
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 90
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0668",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 668
+  }
+}

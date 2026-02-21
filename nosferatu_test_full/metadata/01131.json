@@ -1,0 +1,37 @@
+{
+  "name": "Agent Flux Specter System",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Decryption operations.",
+  "image": "./images/01131.png",
+  "external_url": "https://nosferatu-arena.com/agent/1131",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 83
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 88
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1131",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1131
+  }
+}

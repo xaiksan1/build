@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neural Mind of Critique and Refine",
+  "description": "Systematic review and improvement of drafts. Enhanced with createRectangleElement visualization, teardown_request routing, and directory_traversal analysis.",
+  "image": "./images/00764.png",
+  "external_url": "https://nosferatu-arena.com/agent/764",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 82
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 97
+    }
+  ],
+  "properties": {
+    "method_id": "COR002_EXP_008",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 764
+  }
+}

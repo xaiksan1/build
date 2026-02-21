@@ -1,0 +1,37 @@
+{
+  "name": "Agent Expert Panel Review",
+  "description": "Assemble domain experts for deep specialized analysis - ideal when technical depth and peer review quality are needed",
+  "image": "./images/00490.png",
+  "external_url": "https://nosferatu-arena.com/agent/490",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "collaboration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "collaboration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 87
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 97
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "8009a834-de87-41c2-a44f-d3d65e346aa1",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 490
+  }
+}

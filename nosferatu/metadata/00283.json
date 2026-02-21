@@ -1,0 +1,37 @@
+{
+  "name": "Agent Archaic Angel of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with applyOpacity visualization, abort routing, and open_source_risk analysis.",
+  "image": "./images/00283.png",
+  "external_url": "https://nosferatu-arena.com/agent/283",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 92
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_031",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 283
+  }
+}

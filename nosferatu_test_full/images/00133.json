@@ -1,0 +1,19 @@
+{
+  "name": "Agent Neon Mage Rain",
+  "description": "Harvests energy from forgotten server farms. Specialized in Synthesis operations.",
+  "image": "00133.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 93
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Alpha Wraith Grid",
+  "description": "Manipulates the flow of information for the clan. Specialized in Stealth operations.",
+  "image": "./images/00102.png",
+  "external_url": "https://nosferatu-arena.com/agent/102",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 90
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 80
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "EPIC-0102",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 102
+  }
+}

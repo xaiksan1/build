@@ -1,0 +1,37 @@
+{
+  "name": "Agent Solar Hunter of Critique and Refine",
+  "description": "Systematic review and improvement of drafts. Enhanced with createTextElement visualization, Flask routing, and performance_metrics_extract analysis.",
+  "image": "./images/00804.png",
+  "external_url": "https://nosferatu-arena.com/agent/804",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 86
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 98
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 96
+    }
+  ],
+  "properties": {
+    "method_id": "COR002_EXP_048",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 804
+  }
+}

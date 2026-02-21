@@ -1,0 +1,19 @@
+{
+  "name": "Agent Omega Node Stream",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Analysis operations.",
+  "image": "00531.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 91
+    }
+  ]
+}

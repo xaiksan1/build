@@ -1,0 +1,37 @@
+{
+  "name": "Agent Prime Weaver Code",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Analysis operations.",
+  "image": "./images/01020.png",
+  "external_url": "https://nosferatu-arena.com/agent/1020",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 83
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 95
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1020",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1020
+  }
+}

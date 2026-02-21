@@ -1,0 +1,37 @@
+{
+  "name": "Agent Hindsight Reflection",
+  "description": "Imagine looking back from the future to gain perspective - powerful for project reviews and extracting wisdom from experience",
+  "image": "./images/00718.png",
+  "external_url": "https://nosferatu-arena.com/agent/718",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "retrospective"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "retrospective"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 94
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 89
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 89
+    }
+  ],
+  "properties": {
+    "method_id": "b68d1893-7d6a-45dc-b7d8-6b0a1f575af5",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 718
+  }
+}

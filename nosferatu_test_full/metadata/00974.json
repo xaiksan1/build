@@ -1,0 +1,37 @@
+{
+  "name": "Agent Blood Reaper Circuit",
+  "description": "Manipulates the flow of information for the clan. Specialized in Encryption operations.",
+  "image": "./images/00974.png",
+  "external_url": "https://nosferatu-arena.com/agent/974",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 77
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0974",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 974
+  }
+}

@@ -1,0 +1,6 @@
+/home/ichigo/alexandria/anima-mundi/defense/alexandria-core/build/CMakeFiles/lint.dir
+/home/ichigo/alexandria/anima-mundi/defense/alexandria-core/build/CMakeFiles/test.dir
+/home/ichigo/alexandria/anima-mundi/defense/alexandria-core/build/CMakeFiles/forcetest.dir
+/home/ichigo/alexandria/anima-mundi/defense/alexandria-core/build/CMakeFiles/docs.dir
+/home/ichigo/alexandria/anima-mundi/defense/alexandria-core/build/CMakeFiles/edit_cache.dir
+/home/ichigo/alexandria/anima-mundi/defense/alexandria-core/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,19 @@
+{
+  "name": "Agent Abyssal Vampire Logic",
+  "description": "Executes silent operations in the digital shadows. Specialized in Mining operations.",
+  "image": "00743.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 90
+    }
+  ]
+}

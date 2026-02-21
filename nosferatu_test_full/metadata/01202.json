@@ -1,0 +1,37 @@
+{
+  "name": "Agent Gothic Daemon Kernel",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Analysis operations.",
+  "image": "./images/01202.png",
+  "external_url": "https://nosferatu-arena.com/agent/1202",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 83
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 99
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1202",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1202
+  }
+}

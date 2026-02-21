@@ -1,0 +1,37 @@
+{
+  "name": "Agent One Spirit of Critique and Refine",
+  "description": "Systematic review and improvement of drafts. Enhanced with deepCopy visualization, from_pyfile routing, and clone_sparse analysis.",
+  "image": "./images/00817.png",
+  "external_url": "https://nosferatu-arena.com/agent/817",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 74
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 99
+    }
+  ],
+  "properties": {
+    "method_id": "COR002_EXP_061",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 817
+  }
+}

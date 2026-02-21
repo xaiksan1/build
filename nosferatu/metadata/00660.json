@@ -1,0 +1,37 @@
+{
+  "name": "Agent Radiant Shield of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with renderToolbar visualization, current_app routing, and alerting_rule_extract analysis.",
+  "image": "./images/00660.png",
+  "external_url": "https://nosferatu-arena.com/agent/660",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 88
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 96
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_156",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 660
+  }
+}

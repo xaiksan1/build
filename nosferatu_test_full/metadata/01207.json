@@ -1,0 +1,37 @@
+{
+  "name": "Agent Void Mage Steel",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Infiltration operations.",
+  "image": "./images/01207.png",
+  "external_url": "https://nosferatu-arena.com/agent/1207",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 77
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1207",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1207
+  }
+}

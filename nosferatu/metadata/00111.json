@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neural Lock of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with flipElements visualization, after_view routing, and docker_config_ingest analysis.",
+  "image": "./images/00111.png",
+  "external_url": "https://nosferatu-arena.com/agent/111",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 87
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 99
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_111",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 111
+  }
+}

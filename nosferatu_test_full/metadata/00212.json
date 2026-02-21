@@ -1,0 +1,37 @@
+{
+  "name": "Agent Plasma Guardian Port",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Holding operations.",
+  "image": "./images/00212.png",
+  "external_url": "https://nosferatu-arena.com/agent/212",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 87
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0212",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 212
+  }
+}

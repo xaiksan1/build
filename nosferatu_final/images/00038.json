@@ -1,0 +1,19 @@
+{
+  "name": "Agent Skeleton of Thought",
+  "description": "Create structure first then expand branches in parallel - efficient for generating long content quickly with good organization",
+  "image": "00038.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 90
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Echo Samurai Socket",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Assault operations.",
+  "image": "./images/00408.png",
+  "external_url": "https://nosferatu-arena.com/agent/408",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 77
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 87
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0408",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 408
+  }
+}

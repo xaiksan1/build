@@ -1,0 +1,19 @@
+{
+  "name": "Agent Spectral Ninja Drive",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Synthesis operations.",
+  "image": "00672.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 85
+    }
+  ]
+}

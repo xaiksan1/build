@@ -1,0 +1,37 @@
+{
+  "name": "Agent Cyber Vampire Cloud",
+  "description": "Harvests energy from forgotten server farms. Specialized in Synthesis operations.",
+  "image": "./images/00621.png",
+  "external_url": "https://nosferatu-arena.com/agent/621",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 73
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0621",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 621
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Future Hash Drive",
+  "description": "Executes silent operations in the digital shadows. Specialized in Assault operations.",
+  "image": "./images/00949.png",
+  "external_url": "https://nosferatu-arena.com/agent/949",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 92
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0949",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 949
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Void Guardian Code",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Encryption operations.",
+  "image": "./images/01162.png",
+  "external_url": "https://nosferatu-arena.com/agent/1162",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 71
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 86
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 86
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1162",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1162
+  }
+}

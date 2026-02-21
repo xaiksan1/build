@@ -1,0 +1,19 @@
+{
+  "name": "Agent Neon Wraith Storm",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Mining operations.",
+  "image": "00625.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 89
+    }
+  ]
+}

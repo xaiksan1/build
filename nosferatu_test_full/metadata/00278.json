@@ -1,0 +1,37 @@
+{
+  "name": "Agent Abyssal Lich Steel",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Trading operations.",
+  "image": "./images/00278.png",
+  "external_url": "https://nosferatu-arena.com/agent/278",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 90
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 85
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 85
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0278",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 278
+  }
+}

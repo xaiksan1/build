@@ -1,0 +1,19 @@
+{
+  "name": "Agent Ancient Ronin Script",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Infiltration operations.",
+  "image": "01210.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 94
+    }
+  ]
+}

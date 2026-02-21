@@ -1,0 +1,37 @@
+{
+  "name": "Agent Cryptic Mind of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with embedImage visualization, View routing, and pci_dss_compliance_check analysis.",
+  "image": "./images/00156.png",
+  "external_url": "https://nosferatu-arena.com/agent/156",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 88
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 88
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_156",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 156
+  }
+}

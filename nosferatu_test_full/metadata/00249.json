@@ -1,0 +1,37 @@
+{
+  "name": "Agent Echo Drifter Hub",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Decryption operations.",
+  "image": "./images/00249.png",
+  "external_url": "https://nosferatu-arena.com/agent/249",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 76
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 91
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0249",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 249
+  }
+}

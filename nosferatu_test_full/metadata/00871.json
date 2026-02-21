@@ -1,0 +1,37 @@
+{
+  "name": "Agent Ghost Miner Code",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Assault operations.",
+  "image": "./images/00871.png",
+  "external_url": "https://nosferatu-arena.com/agent/871",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 79
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0871",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 871
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation",
+  "image": "./images/00107.png",
+  "external_url": "https://nosferatu-arena.com/agent/107",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 80
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "c626a446-9470-44df-bc9b-15b031190a4d",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 107
+  }
+}

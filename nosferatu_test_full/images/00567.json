@@ -1,0 +1,19 @@
+{
+  "name": "Agent Void Miner Bios",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Mining operations.",
+  "image": "00567.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 84
+    }
+  ]
+}

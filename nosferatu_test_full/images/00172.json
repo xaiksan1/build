@@ -1,0 +1,19 @@
+{
+  "name": "Agent Omega Ronin Circuit",
+  "description": "Manipulates the flow of information for the clan. Specialized in Assault operations.",
+  "image": "00172.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 92
+    }
+  ]
+}

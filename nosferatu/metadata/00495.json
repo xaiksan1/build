@@ -1,0 +1,37 @@
+{
+  "name": "Agent Echo Mind of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with applyFont visualization, Request routing, and infrastructure_code_ingest analysis.",
+  "image": "./images/00495.png",
+  "external_url": "https://nosferatu-arena.com/agent/495",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 84
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_243",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 495
+  }
+}

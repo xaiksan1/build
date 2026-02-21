@@ -1,0 +1,19 @@
+{
+  "name": "Agent Crimson Ronin Circuit",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Mining operations.",
+  "image": "00799.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 87
+    }
+  ]
+}

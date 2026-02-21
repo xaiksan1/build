@@ -1,0 +1,37 @@
+{
+  "name": "Agent Quantum Asset Flow",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Synthesis operations.",
+  "image": "./images/00343.png",
+  "external_url": "https://nosferatu-arena.com/agent/343",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 74
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 89
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 89
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0343",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 343
+  }
+}

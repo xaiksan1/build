@@ -1,0 +1,37 @@
+{
+  "name": "Agent Roguelike Permadeath",
+  "description": "Treat decisions as irreversible to force careful high-stakes analysis - ideal for critical decisions with no second chances",
+  "image": "./images/00974.png",
+  "external_url": "https://nosferatu-arena.com/agent/974",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "optimization"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "optimization"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 81
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 98
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "ef8f943c-39ab-4ccb-86cf-d1fcd3061ad2",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 974
+  }
+}

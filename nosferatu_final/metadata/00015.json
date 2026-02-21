@@ -1,0 +1,37 @@
+{
+  "name": "Agent Socratic Questioning",
+  "description": "Use targeted questions to reveal hidden assumptions and guide discovery - excellent for teaching and helping others reach insights themselves",
+  "image": "./images/00015.png",
+  "external_url": "https://nosferatu-arena.com/agent/15",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Type",
+      "value": ""
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 86
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 86
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 86
+    }
+  ],
+  "properties": {
+    "method_id": "Socratic Questioning",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 15
+  }
+}

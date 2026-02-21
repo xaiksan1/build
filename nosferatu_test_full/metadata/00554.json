@@ -1,0 +1,37 @@
+{
+  "name": "Agent Zero Walker Core",
+  "description": "Manipulates the flow of information for the clan. Specialized in Defense operations.",
+  "image": "./images/00554.png",
+  "external_url": "https://nosferatu-arena.com/agent/554",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 75
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 90
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0554",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 554
+  }
+}

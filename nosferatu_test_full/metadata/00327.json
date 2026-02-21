@@ -1,0 +1,37 @@
+{
+  "name": "Agent Quantum Walker Nexus",
+  "description": "Executes silent operations in the digital shadows. Specialized in Assault operations.",
+  "image": "./images/00327.png",
+  "external_url": "https://nosferatu-arena.com/agent/327",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 85
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 90
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0327",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 327
+  }
+}

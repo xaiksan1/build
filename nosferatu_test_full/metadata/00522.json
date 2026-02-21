@@ -1,0 +1,37 @@
+{
+  "name": "Agent Ancient Hunter Circuit",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Assault operations.",
+  "image": "./images/00522.png",
+  "external_url": "https://nosferatu-arena.com/agent/522",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 70
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 80
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0522",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 522
+  }
+}

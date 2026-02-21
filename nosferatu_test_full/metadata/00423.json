@@ -1,0 +1,37 @@
+{
+  "name": "Agent Ancient Stalker Drive",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Assault operations.",
+  "image": "./images/00423.png",
+  "external_url": "https://nosferatu-arena.com/agent/423",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 94
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 89
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 89
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0423",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 423
+  }
+}

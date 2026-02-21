@@ -1,0 +1,37 @@
+{
+  "name": "Agent Ghost Ronin System",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Defense operations.",
+  "image": "./images/00471.png",
+  "external_url": "https://nosferatu-arena.com/agent/471",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 89
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 89
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 99
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0471",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 471
+  }
+}

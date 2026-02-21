@@ -1,0 +1,37 @@
+{
+  "name": "Agent Zero Weaver Wave",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Stealth operations.",
+  "image": "./images/01122.png",
+  "external_url": "https://nosferatu-arena.com/agent/1122",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 70
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 80
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1122",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1122
+  }
+}

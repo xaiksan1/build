@@ -1,0 +1,37 @@
+{
+  "name": "Agent Phantom Wraith System",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Assault operations.",
+  "image": "./images/00238.png",
+  "external_url": "https://nosferatu-arena.com/agent/238",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 81
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 86
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0238",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 238
+  }
+}

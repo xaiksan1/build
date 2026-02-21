@@ -1,0 +1,37 @@
+{
+  "name": "Agent Zero Vampire System",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Defense operations.",
+  "image": "./images/00117.png",
+  "external_url": "https://nosferatu-arena.com/agent/117",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 84
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 89
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 99
+    }
+  ],
+  "properties": {
+    "method_id": "EPIC-0117",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 117
+  }
+}

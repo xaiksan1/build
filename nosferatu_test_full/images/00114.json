@@ -1,0 +1,19 @@
+{
+  "name": "Agent Cryptic Daemon Logic",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Trading operations.",
+  "image": "00114.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 89
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Plasma Guardian System",
+  "description": "Manipulates the flow of information for the clan. Specialized in Stealth operations.",
+  "image": "./images/00954.png",
+  "external_url": "https://nosferatu-arena.com/agent/954",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 86
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 81
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0954",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 954
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Abyssal Reaper Circuit",
+  "description": "Harvests energy from forgotten server farms. Specialized in Forging operations.",
+  "image": "./images/01248.png",
+  "external_url": "https://nosferatu-arena.com/agent/1248",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 73
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 88
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 88
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1248",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1248
+  }
+}

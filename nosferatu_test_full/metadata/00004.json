@@ -1,0 +1,37 @@
+{
+  "name": "Agent Blood Mage Code",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Assault operations.",
+  "image": "./images/00004.png",
+  "external_url": "https://nosferatu-arena.com/agent/4",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 74
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "LEGENDARY-0004",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 4
+  }
+}

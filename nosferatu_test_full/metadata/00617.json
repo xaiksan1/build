@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neon Knight Fire",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Holding operations.",
+  "image": "./images/00617.png",
+  "external_url": "https://nosferatu-arena.com/agent/617",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 89
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0617",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 617
+  }
+}

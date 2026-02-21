@@ -1,0 +1,19 @@
+{
+  "name": "Agent Quantum Hacker Code",
+  "description": "Executes silent operations in the digital shadows. Specialized in Infiltration operations.",
+  "image": "00075.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 91
+    }
+  ]
+}

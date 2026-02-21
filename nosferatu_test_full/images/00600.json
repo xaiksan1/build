@@ -1,0 +1,19 @@
+{
+  "name": "Agent Alpha Slayer Storm",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Encryption operations.",
+  "image": "00600.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 82
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neural Key Port",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Synthesis operations.",
+  "image": "./images/00824.png",
+  "external_url": "https://nosferatu-arena.com/agent/824",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 80
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 80
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0824",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 824
+  }
+}

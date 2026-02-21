@@ -1,0 +1,19 @@
+{
+  "name": "Agent Explain Reasoning",
+  "description": "Walk through step-by-step thinking to show how conclusions were reached - crucial for transparency and helping others understand complex logic",
+  "image": "00012.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 81
+    }
+  ]
+}

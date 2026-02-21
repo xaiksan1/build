@@ -1,0 +1,37 @@
+{
+  "name": "Agent Active Recall Testing",
+  "description": "Test understanding without references to verify true knowledge - essential for identifying gaps and reinforcing mastery",
+  "image": "./images/01126.png",
+  "external_url": "https://nosferatu-arena.com/agent/1126",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "learning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "learning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 93
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 83
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "93e25741-1df7-4774-be3a-57851e2e2abd",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1126
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Agent Shadow Slayer Steel",
+  "description": "Executes silent operations in the digital shadows. Specialized in Analysis operations.",
+  "image": "00816.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 87
+    }
+  ]
+}

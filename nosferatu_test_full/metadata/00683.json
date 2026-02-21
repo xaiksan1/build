@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neural Guardian Flow",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Stealth operations.",
+  "image": "./images/00683.png",
+  "external_url": "https://nosferatu-arena.com/agent/683",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 91
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 86
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 86
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0683",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 683
+  }
+}

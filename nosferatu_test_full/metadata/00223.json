@@ -1,0 +1,37 @@
+{
+  "name": "Agent Zero Chain Protocol",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Decryption operations.",
+  "image": "./images/00223.png",
+  "external_url": "https://nosferatu-arena.com/agent/223",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 94
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0223",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 223
+  }
+}

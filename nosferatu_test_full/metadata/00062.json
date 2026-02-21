@@ -1,0 +1,37 @@
+{
+  "name": "Agent Vortex Oracle Protocol",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Forging operations.",
+  "image": "./images/00062.png",
+  "external_url": "https://nosferatu-arena.com/agent/62",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 75
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 85
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 85
+    }
+  ],
+  "properties": {
+    "method_id": "EPIC-0062",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 62
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Omega Reaper Flow",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Decryption operations.",
+  "image": "./images/00166.png",
+  "external_url": "https://nosferatu-arena.com/agent/166",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 87
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 87
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0166",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 166
+  }
+}

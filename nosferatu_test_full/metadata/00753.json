@@ -1,0 +1,37 @@
+{
+  "name": "Agent Abyssal Samurai Fog",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Defense operations.",
+  "image": "./images/00753.png",
+  "external_url": "https://nosferatu-arena.com/agent/753",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 81
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 91
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0753",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 753
+  }
+}

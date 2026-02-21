@@ -1,0 +1,19 @@
+{
+  "name": "Agent Prime Samurai Rain",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Stealth operations.",
+  "image": "00622.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 91
+    }
+  ]
+}

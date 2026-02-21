@@ -1,0 +1,37 @@
+{
+  "name": "Agent Zero Samurai Logic",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Holding operations.",
+  "image": "./images/00585.png",
+  "external_url": "https://nosferatu-arena.com/agent/585",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 90
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 85
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 85
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0585",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 585
+  }
+}

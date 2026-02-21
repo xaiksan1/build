@@ -1,0 +1,37 @@
+{
+  "name": "Agent Cyber Hash Data",
+  "description": "Manipulates the flow of information for the clan. Specialized in Infiltration operations.",
+  "image": "./images/00126.png",
+  "external_url": "https://nosferatu-arena.com/agent/126",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 80
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 80
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0126",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 126
+  }
+}

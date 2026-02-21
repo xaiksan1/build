@@ -1,0 +1,37 @@
+{
+  "name": "Agent Ethereal Eye of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with applyFont visualization, session_save routing, and unused_import_detection analysis.",
+  "image": "./images/00184.png",
+  "external_url": "https://nosferatu-arena.com/agent/184",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 83
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 99
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 88
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_184",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 184
+  }
+}

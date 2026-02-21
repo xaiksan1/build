@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neural Weaver of Critique and Refine",
+  "description": "Systematic review and improvement of drafts. Enhanced with isPointInRectangle visualization, from_pyfile routing, and code_smell_detection analysis.",
+  "image": "./images/00802.png",
+  "external_url": "https://nosferatu-arena.com/agent/802",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 80
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 98
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "COR002_EXP_046",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 802
+  }
+}

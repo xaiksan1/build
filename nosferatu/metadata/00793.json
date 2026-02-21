@@ -1,0 +1,37 @@
+{
+  "name": "Agent Prime Spirit of Critique and Refine",
+  "description": "Systematic review and improvement of drafts. Enhanced with clearSelection visualization, teardown_app routing, and commit_history_ingest analysis.",
+  "image": "./images/00793.png",
+  "external_url": "https://nosferatu-arena.com/agent/793",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 91
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 96
+    }
+  ],
+  "properties": {
+    "method_id": "COR002_EXP_037",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 793
+  }
+}

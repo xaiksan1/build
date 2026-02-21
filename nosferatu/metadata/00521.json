@@ -1,0 +1,37 @@
+{
+  "name": "Agent Shadow Oracle of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with changeElementStyle visualization, g routing, and pattern_optimization analysis.",
+  "image": "./images/00521.png",
+  "external_url": "https://nosferatu-arena.com/agent/521",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 79
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 89
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_017",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 521
+  }
+}

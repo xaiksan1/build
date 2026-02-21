@@ -1,0 +1,37 @@
+{
+  "name": "Agent Abyssal Stalker Nexus",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Analysis operations.",
+  "image": "./images/00985.png",
+  "external_url": "https://nosferatu-arena.com/agent/985",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 83
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 88
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0985",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 985
+  }
+}

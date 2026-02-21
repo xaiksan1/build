@@ -1,0 +1,37 @@
+{
+  "name": "Agent Echo Link Script",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Stealth operations.",
+  "image": "./images/00464.png",
+  "external_url": "https://nosferatu-arena.com/agent/464",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 88
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 83
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0464",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 464
+  }
+}

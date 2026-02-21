@@ -1,0 +1,19 @@
+{
+  "name": "Agent Digital Ronin Ice",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Encryption operations.",
+  "image": "00589.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 83
+    }
+  ]
+}

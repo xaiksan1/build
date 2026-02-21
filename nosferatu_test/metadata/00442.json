@@ -1,0 +1,37 @@
+{
+  "name": "Agent Explain Reasoning",
+  "description": "Walk through step-by-step thinking to show how conclusions were reached - crucial for transparency and helping others understand complex logic",
+  "image": "./images/00442.png",
+  "external_url": "https://nosferatu-arena.com/agent/442",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 93
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 83
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "d63b24f7-a277-4d5a-bcaa-9eb4d2bf311f",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 442
+  }
+}

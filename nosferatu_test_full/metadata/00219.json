@@ -1,0 +1,37 @@
+{
+  "name": "Agent Iron Sentinel Nexus",
+  "description": "Manipulates the flow of information for the clan. Specialized in Stealth operations.",
+  "image": "./images/00219.png",
+  "external_url": "https://nosferatu-arena.com/agent/219",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 82
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0219",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 219
+  }
+}

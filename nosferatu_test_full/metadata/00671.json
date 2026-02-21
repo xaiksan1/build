@@ -1,0 +1,37 @@
+{
+  "name": "Agent Blood Specter Code",
+  "description": "Harvests energy from forgotten server farms. Specialized in Defense operations.",
+  "image": "./images/00671.png",
+  "external_url": "https://nosferatu-arena.com/agent/671",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 82
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 87
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0671",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 671
+  }
+}

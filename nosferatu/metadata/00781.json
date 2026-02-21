@@ -1,0 +1,37 @@
+{
+  "name": "Agent Ethereal Engine of Critique and Refine",
+  "description": "Systematic review and improvement of drafts. Enhanced with calculateBounds visualization, cookie_secure routing, and transitive_dependency_audit analysis.",
+  "image": "./images/00781.png",
+  "external_url": "https://nosferatu-arena.com/agent/781",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 75
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 95
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 95
+    }
+  ],
+  "properties": {
+    "method_id": "COR002_EXP_025",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 781
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Zero Drifter Circuit",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Synthesis operations.",
+  "image": "./images/00183.png",
+  "external_url": "https://nosferatu-arena.com/agent/183",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 75
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 90
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0183",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 183
+  }
+}

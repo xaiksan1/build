@@ -1,0 +1,19 @@
+{
+  "name": "Agent Plasma Wraith Fire",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Trading operations.",
+  "image": "00048.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 92
+    }
+  ]
+}

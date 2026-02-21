@@ -1,0 +1,19 @@
+{
+  "name": "Agent Crimson Lich Fog",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Holding operations.",
+  "image": "00358.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 90
+    }
+  ]
+}

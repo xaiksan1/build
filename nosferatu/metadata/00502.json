@@ -1,0 +1,37 @@
+{
+  "name": "Agent Solid Cipher of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with applyRoughness visualization, after_view routing, and code_quality_analysis analysis.",
+  "image": "./images/00502.png",
+  "external_url": "https://nosferatu-arena.com/agent/502",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 94
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 98
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_250",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 502
+  }
+}

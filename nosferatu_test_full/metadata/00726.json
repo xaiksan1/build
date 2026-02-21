@@ -1,0 +1,37 @@
+{
+  "name": "Agent Future Coder Stream",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Holding operations.",
+  "image": "./images/00726.png",
+  "external_url": "https://nosferatu-arena.com/agent/726",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 88
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 83
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0726",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 726
+  }
+}

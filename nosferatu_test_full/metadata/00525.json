@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neon Daemon Mist",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Stealth operations.",
+  "image": "./images/00525.png",
+  "external_url": "https://nosferatu-arena.com/agent/525",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 72
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 87
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0525",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 525
+  }
+}

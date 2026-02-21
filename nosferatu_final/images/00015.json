@@ -1,0 +1,19 @@
+{
+  "name": "Agent Socratic Questioning",
+  "description": "Use targeted questions to reveal hidden assumptions and guide discovery - excellent for teaching and helping others reach insights themselves",
+  "image": "00015.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 86
+    }
+  ]
+}

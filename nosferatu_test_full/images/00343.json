@@ -1,0 +1,19 @@
+{
+  "name": "Agent Quantum Asset Flow",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Synthesis operations.",
+  "image": "00343.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 89
+    }
+  ]
+}

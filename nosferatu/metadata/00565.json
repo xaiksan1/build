@@ -1,0 +1,37 @@
+{
+  "name": "Agent Flux Node of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with createFreeDrawElement visualization, test_request_context routing, and format_summary analysis.",
+  "image": "./images/00565.png",
+  "external_url": "https://nosferatu-arena.com/agent/565",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 80
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_061",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 565
+  }
+}

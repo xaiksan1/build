@@ -1,0 +1,19 @@
+{
+  "name": "Agent Neural Token Flow",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Holding operations.",
+  "image": "00090.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 85
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Solar Matrix of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with clearSelection visualization, get_template_attribute routing, and complexity_analysis analysis.",
+  "image": "./images/00351.png",
+  "external_url": "https://nosferatu-arena.com/agent/351",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 93
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_099",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 351
+  }
+}

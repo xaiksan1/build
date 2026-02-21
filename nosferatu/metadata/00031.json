@@ -1,0 +1,37 @@
+{
+  "name": "Agent Static Scribe of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with calculateBounds visualization, errorhandler routing, and multi_branch_clone analysis.",
+  "image": "./images/00031.png",
+  "external_url": "https://nosferatu-arena.com/agent/31",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 73
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_031",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 31
+  }
+}

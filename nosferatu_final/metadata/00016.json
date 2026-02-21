@@ -1,0 +1,37 @@
+{
+  "name": "Agent Reverse Engineering",
+  "description": "Work backwards from desired outcome to find implementation path - powerful for goal achievement and understanding how to reach specific endpoints",
+  "image": "./images/00016.png",
+  "external_url": "https://nosferatu-arena.com/agent/16",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Type",
+      "value": ""
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 84
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 84
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 84
+    }
+  ],
+  "properties": {
+    "method_id": "Reverse Engineering",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 16
+  }
+}

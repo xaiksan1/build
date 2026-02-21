@@ -1,0 +1,37 @@
+{
+  "name": "Agent Infernal Avatar of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with getDistance visualization, blueprint_before_request routing, and infrastructure_code_ingest analysis.",
+  "image": "./images/00098.png",
+  "external_url": "https://nosferatu-arena.com/agent/98",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 82
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 96
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_098",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 98
+  }
+}

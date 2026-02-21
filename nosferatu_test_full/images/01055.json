@@ -1,0 +1,19 @@
+{
+  "name": "Agent Omega Miner System",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Defense operations.",
+  "image": "01055.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 92
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Agent Shadow Miner Logic",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Decryption operations.",
+  "image": "00637.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 82
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Omega Stalker Matrix",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Assault operations.",
+  "image": "./images/00345.png",
+  "external_url": "https://nosferatu-arena.com/agent/345",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 92
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0345",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 345
+  }
+}

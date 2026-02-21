@@ -1,0 +1,19 @@
+{
+  "name": "Agent Roguelike Permadeath",
+  "description": "Treat decisions as irreversible to force careful high-stakes analysis - ideal for critical decisions with no second chances",
+  "image": "00024.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 94
+    }
+  ]
+}

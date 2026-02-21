@@ -1,0 +1,37 @@
+{
+  "name": "Agent Hollow Hash Logic",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Defense operations.",
+  "image": "./images/00964.png",
+  "external_url": "https://nosferatu-arena.com/agent/964",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 81
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 91
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0964",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 964
+  }
+}

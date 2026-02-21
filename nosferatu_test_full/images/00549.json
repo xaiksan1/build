@@ -1,0 +1,19 @@
+{
+  "name": "Agent Flux Specter Port",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Forging operations.",
+  "image": "00549.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 86
+    }
+  ]
+}

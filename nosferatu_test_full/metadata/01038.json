@@ -1,0 +1,37 @@
+{
+  "name": "Agent Techno Vampire Storm",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Assault operations.",
+  "image": "./images/01038.png",
+  "external_url": "https://nosferatu-arena.com/agent/1038",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 88
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 88
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 88
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1038",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1038
+  }
+}

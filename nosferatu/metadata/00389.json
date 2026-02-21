@@ -1,0 +1,37 @@
+{
+  "name": "Agent Lunar Architect of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with createFrame visualization, session_permanent routing, and contributor_map analysis.",
+  "image": "./images/00389.png",
+  "external_url": "https://nosferatu-arena.com/agent/389",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 86
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 96
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_137",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 389
+  }
+}

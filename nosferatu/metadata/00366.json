@@ -1,0 +1,37 @@
+{
+  "name": "Agent Archaic Eye of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with rotatePoint visualization, FlaskClient routing, and clone_with_auth analysis.",
+  "image": "./images/00366.png",
+  "external_url": "https://nosferatu-arena.com/agent/366",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 71
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 95
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_114",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 366
+  }
+}

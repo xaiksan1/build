@@ -1,0 +1,37 @@
+{
+  "name": "Agent Plasma Soul of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with editTextElement visualization, send_file routing, and cyclomatic_complexity analysis.",
+  "image": "./images/00193.png",
+  "external_url": "https://nosferatu-arena.com/agent/193",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 75
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 85
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_193",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 193
+  }
+}

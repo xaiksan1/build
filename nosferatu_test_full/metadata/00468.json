@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neon Ninja Kernel",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Decryption operations.",
+  "image": "./images/00468.png",
+  "external_url": "https://nosferatu-arena.com/agent/468",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 93
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0468",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 468
+  }
+}

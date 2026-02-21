@@ -1,0 +1,37 @@
+{
+  "name": "Agent Cryptic Coder Rain",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Assault operations.",
+  "image": "./images/00331.png",
+  "external_url": "https://nosferatu-arena.com/agent/331",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 82
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0331",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 331
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Techno Miner Matrix",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Infiltration operations.",
+  "image": "./images/00995.png",
+  "external_url": "https://nosferatu-arena.com/agent/995",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 75
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 90
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0995",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 995
+  }
+}

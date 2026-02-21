@@ -1,0 +1,19 @@
+{
+  "name": "Agent Dark Lich Shell",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Decryption operations.",
+  "image": "01071.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 89
+    }
+  ]
+}

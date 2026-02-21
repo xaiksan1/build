@@ -1,0 +1,37 @@
+{
+  "name": "Agent Spectral Vampire Fog",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Stealth operations.",
+  "image": "./images/00352.png",
+  "external_url": "https://nosferatu-arena.com/agent/352",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 77
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0352",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 352
+  }
+}

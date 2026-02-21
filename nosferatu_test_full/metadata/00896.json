@@ -1,0 +1,37 @@
+{
+  "name": "Agent Hollow Daemon Cloud",
+  "description": "Executes silent operations in the digital shadows. Specialized in Infiltration operations.",
+  "image": "./images/00896.png",
+  "external_url": "https://nosferatu-arena.com/agent/896",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 84
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 89
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 89
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0896",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 896
+  }
+}

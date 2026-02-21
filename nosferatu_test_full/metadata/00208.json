@@ -1,0 +1,37 @@
+{
+  "name": "Agent Cyber Hunter Bios",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Defense operations.",
+  "image": "./images/00208.png",
+  "external_url": "https://nosferatu-arena.com/agent/208",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 89
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 89
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 89
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0208",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 208
+  }
+}

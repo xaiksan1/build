@@ -1,0 +1,37 @@
+{
+  "name": "Agent Techno Hacker Nexus",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Trading operations.",
+  "image": "./images/00362.png",
+  "external_url": "https://nosferatu-arena.com/agent/362",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 80
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 85
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 85
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0362",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 362
+  }
+}

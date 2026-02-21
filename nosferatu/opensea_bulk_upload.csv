@@ -1,0 +1,4 @@
+name,description,image_url,external_url,collection_name,rarity,price_eth,method_id
+Agent NOSFERATU-CM-035,Agent NOSFERATU-CM-035 (ParallelSlotExecution),https://nosferatu-nfts.example.com/images/00001.png,https://nosferatu-nfts.example.com/agent/1,SUPER-AGENTS NOSFERATU: Data Extraction Masters,Common,0.01,NOSFERATU-CM-035
+Agent NOSFERATU-FIN-010,Agent NOSFERATU-FIN-010 (ExponentialReportGeneration),https://nosferatu-nfts.example.com/images/00002.png,https://nosferatu-nfts.example.com/agent/2,SUPER-AGENTS NOSFERATU: Data Extraction Masters,Rare,0.1,NOSFERATU-FIN-010
+Agent NOSFERATU-ZAI-023,Agent NOSFERATU-ZAI-023 (ExponentialSystemBuilding),https://nosferatu-nfts.example.com/images/00003.png,https://nosferatu-nfts.example.com/agent/3,SUPER-AGENTS NOSFERATU: Data Extraction Masters,Legendary,2.0,NOSFERATU-ZAI-023

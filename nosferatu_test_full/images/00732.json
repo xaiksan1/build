@@ -1,0 +1,19 @@
+{
+  "name": "Agent Neon Key Data",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Trading operations.",
+  "image": "00732.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 86
+    }
+  ]
+}

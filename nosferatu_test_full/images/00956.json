@@ -1,0 +1,19 @@
+{
+  "name": "Agent Techno Specter Drive",
+  "description": "Executes silent operations in the digital shadows. Specialized in Trading operations.",
+  "image": "00956.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 94
+    }
+  ]
+}

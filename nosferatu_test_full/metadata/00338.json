@@ -1,0 +1,37 @@
+{
+  "name": "Agent Future Lich Flow",
+  "description": "Manipulates the flow of information for the clan. Specialized in Infiltration operations.",
+  "image": "./images/00338.png",
+  "external_url": "https://nosferatu-arena.com/agent/338",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 73
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0338",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 338
+  }
+}

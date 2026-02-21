@@ -1,0 +1,37 @@
+{
+  "name": "Agent Spectral Hacker Circuit",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Mining operations.",
+  "image": "./images/00887.png",
+  "external_url": "https://nosferatu-arena.com/agent/887",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Mining"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Mining"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 86
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 86
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 86
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0887",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 887
+  }
+}

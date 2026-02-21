@@ -1,0 +1,37 @@
+{
+  "name": "Agent Hollow Walker Mist",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Holding operations.",
+  "image": "./images/01015.png",
+  "external_url": "https://nosferatu-arena.com/agent/1015",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 70
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 80
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1015",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1015
+  }
+}

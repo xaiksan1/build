@@ -1,0 +1,37 @@
+{
+  "name": "Agent Iron Sentinel Network",
+  "description": "Harvests energy from forgotten server farms. Specialized in Synthesis operations.",
+  "image": "./images/00878.png",
+  "external_url": "https://nosferatu-arena.com/agent/878",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 87
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0878",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 878
+  }
+}

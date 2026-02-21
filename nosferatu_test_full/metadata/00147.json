@@ -1,0 +1,37 @@
+{
+  "name": "Agent Dark Drifter Hub",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Holding operations.",
+  "image": "./images/00147.png",
+  "external_url": "https://nosferatu-arena.com/agent/147",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 78
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 83
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0147",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 147
+  }
+}

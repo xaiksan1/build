@@ -1,0 +1,37 @@
+{
+  "name": "Agent Ghost Drifter Ice",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Assault operations.",
+  "image": "./images/00012.png",
+  "external_url": "https://nosferatu-arena.com/agent/12",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 94
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 84
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 84
+    }
+  ],
+  "properties": {
+    "method_id": "LEGENDARY-0012",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 12
+  }
+}

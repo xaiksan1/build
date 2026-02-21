@@ -1,0 +1,37 @@
+{
+  "name": "Agent Techno Weaver Port",
+  "description": "Harvests energy from forgotten server farms. Specialized in Trading operations.",
+  "image": "./images/00487.png",
+  "external_url": "https://nosferatu-arena.com/agent/487",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 89
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 84
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 84
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0487",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 487
+  }
+}

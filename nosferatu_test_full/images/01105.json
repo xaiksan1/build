@@ -1,0 +1,19 @@
+{
+  "name": "Agent Shadow Miner Steel",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Synthesis operations.",
+  "image": "01105.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 93
+    }
+  ]
+}

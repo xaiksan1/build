@@ -1,0 +1,19 @@
+{
+  "name": "Agent Omega Coder Socket",
+  "description": "Harvests energy from forgotten server farms. Specialized in Holding operations.",
+  "image": "00397.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 90
+    }
+  ]
+}

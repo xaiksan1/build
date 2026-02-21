@@ -1,0 +1,37 @@
+{
+  "name": "Agent Zero Samurai Kernel",
+  "description": "Manipulates the flow of information for the clan. Specialized in Analysis operations.",
+  "image": "./images/00702.png",
+  "external_url": "https://nosferatu-arena.com/agent/702",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 94
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 96
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0702",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 702
+  }
+}

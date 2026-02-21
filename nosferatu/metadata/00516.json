@@ -1,0 +1,37 @@
+{
+  "name": "Agent Cyber Golem of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with loadFromJSON visualization, abort routing, and validate_token analysis.",
+  "image": "./images/00516.png",
+  "external_url": "https://nosferatu-arena.com/agent/516",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 85
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 99
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_012",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 516
+  }
+}

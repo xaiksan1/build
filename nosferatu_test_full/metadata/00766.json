@@ -1,0 +1,37 @@
+{
+  "name": "Agent Gothic Token Ice",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Synthesis operations.",
+  "image": "./images/00766.png",
+  "external_url": "https://nosferatu-arena.com/agent/766",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 94
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 84
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 84
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0766",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 766
+  }
+}

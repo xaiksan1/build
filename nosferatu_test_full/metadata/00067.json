@@ -1,0 +1,37 @@
+{
+  "name": "Agent Night Node Core",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Holding operations.",
+  "image": "./images/00067.png",
+  "external_url": "https://nosferatu-arena.com/agent/67",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 82
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "EPIC-0067",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 67
+  }
+}

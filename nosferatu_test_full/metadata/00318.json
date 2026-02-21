@@ -1,0 +1,37 @@
+{
+  "name": "Agent Vortex Token Kernel",
+  "description": "Harvests energy from forgotten server farms. Specialized in Forging operations.",
+  "image": "./images/00318.png",
+  "external_url": "https://nosferatu-arena.com/agent/318",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 72
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 87
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0318",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 318
+  }
+}

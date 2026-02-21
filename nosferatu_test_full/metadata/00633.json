@@ -1,0 +1,37 @@
+{
+  "name": "Agent Crimson Mage Port",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Defense operations.",
+  "image": "./images/00633.png",
+  "external_url": "https://nosferatu-arena.com/agent/633",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 93
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 83
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0633",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 633
+  }
+}

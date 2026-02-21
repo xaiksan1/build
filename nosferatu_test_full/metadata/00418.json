@@ -1,0 +1,37 @@
+{
+  "name": "Agent Spectral Weaver Rain",
+  "description": "Harvests energy from forgotten server farms. Specialized in Defense operations.",
+  "image": "./images/00418.png",
+  "external_url": "https://nosferatu-arena.com/agent/418",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 78
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 83
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0418",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 418
+  }
+}

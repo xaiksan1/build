@@ -1,0 +1,19 @@
+{
+  "name": "Agent Unreliable Narrator Mode",
+  "description": "Question assumptions and biases by adopting skeptical perspective - crucial for detecting hidden agendas and finding balanced truth",
+  "image": "00021.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 81
+    }
+  ]
+}

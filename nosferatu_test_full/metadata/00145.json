@@ -1,0 +1,37 @@
+{
+  "name": "Agent Iron Wraith Pipe",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Infiltration operations.",
+  "image": "./images/00145.png",
+  "external_url": "https://nosferatu-arena.com/agent/145",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 84
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 84
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 84
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0145",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 145
+  }
+}

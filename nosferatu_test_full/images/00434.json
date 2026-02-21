@@ -1,0 +1,19 @@
+{
+  "name": "Agent Techno Coder Rain",
+  "description": "Harvests energy from forgotten server farms. Specialized in Infiltration operations.",
+  "image": "00434.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 85
+    }
+  ]
+}

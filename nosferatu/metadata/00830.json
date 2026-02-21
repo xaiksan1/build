@@ -1,0 +1,37 @@
+{
+  "name": "Agent Echo Soul of Critique and Refine",
+  "description": "Systematic review and improvement of drafts. Enhanced with restoreElements visualization, errorhandler routing, and clone_with_auth analysis.",
+  "image": "./images/00830.png",
+  "external_url": "https://nosferatu-arena.com/agent/830",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 80
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 98
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "COR002_EXP_074",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 830
+  }
+}

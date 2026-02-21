@@ -1,0 +1,19 @@
+{
+  "name": "Agent Dark Asset Flow",
+  "description": "Harvests energy from forgotten server farms. Specialized in Stealth operations.",
+  "image": "00810.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 80
+    }
+  ]
+}

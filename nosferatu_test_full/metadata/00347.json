@@ -1,0 +1,37 @@
+{
+  "name": "Agent Ghost Hunter Grid",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Holding operations.",
+  "image": "./images/00347.png",
+  "external_url": "https://nosferatu-arena.com/agent/347",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 85
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 80
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0347",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 347
+  }
+}

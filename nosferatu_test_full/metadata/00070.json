@@ -1,0 +1,37 @@
+{
+  "name": "Agent Iron Link Circuit",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Synthesis operations.",
+  "image": "./images/00070.png",
+  "external_url": "https://nosferatu-arena.com/agent/70",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 94
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 89
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 89
+    }
+  ],
+  "properties": {
+    "method_id": "EPIC-0070",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 70
+  }
+}

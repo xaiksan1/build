@@ -1,0 +1,37 @@
+{
+  "name": "Agent Ethereal Key of Critique and Refine",
+  "description": "Systematic review and improvement of drafts. Enhanced with changeElementStyle visualization, render_template routing, and vulnerability_scan analysis.",
+  "image": "./images/00807.png",
+  "external_url": "https://nosferatu-arena.com/agent/807",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 77
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 97
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 97
+    }
+  ],
+  "properties": {
+    "method_id": "COR002_EXP_051",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 807
+  }
+}

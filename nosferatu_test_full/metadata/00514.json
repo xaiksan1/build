@@ -1,0 +1,37 @@
+{
+  "name": "Agent Quantum Ninja Script",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Encryption operations.",
+  "image": "./images/00514.png",
+  "external_url": "https://nosferatu-arena.com/agent/514",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 84
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0514",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 514
+  }
+}

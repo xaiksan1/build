@@ -1,0 +1,37 @@
+{
+  "name": "Agent Hollow Ronin Socket",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Holding operations.",
+  "image": "./images/00988.png",
+  "external_url": "https://nosferatu-arena.com/agent/988",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 83
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 83
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0988",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 988
+  }
+}

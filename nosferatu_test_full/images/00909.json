@@ -1,0 +1,19 @@
+{
+  "name": "Agent Vortex Ninja Socket",
+  "description": "Manipulates the flow of information for the clan. Specialized in Infiltration operations.",
+  "image": "00909.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 82
+    }
+  ]
+}

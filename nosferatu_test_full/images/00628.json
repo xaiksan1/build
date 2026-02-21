@@ -1,0 +1,19 @@
+{
+  "name": "Agent Cryptic Specter Logic",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Analysis operations.",
+  "image": "00628.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 94
+    }
+  ]
+}

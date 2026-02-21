@@ -1,0 +1,37 @@
+{
+  "name": "Agent Giga Cipher of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with exportToSVG visualization, FlaskClient routing, and multi_tag_parse analysis.",
+  "image": "./images/00463.png",
+  "external_url": "https://nosferatu-arena.com/agent/463",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 74
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 96
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 89
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_211",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 463
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Omega Sentinel Code",
+  "description": "Manipulates the flow of information for the clan. Specialized in Stealth operations.",
+  "image": "./images/00712.png",
+  "external_url": "https://nosferatu-arena.com/agent/712",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 88
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0712",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 712
+  }
+}

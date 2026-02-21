@@ -1,0 +1,37 @@
+{
+  "name": "Agent Digital Knight Rain",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Defense operations.",
+  "image": "./images/00488.png",
+  "external_url": "https://nosferatu-arena.com/agent/488",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 71
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 86
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 86
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0488",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 488
+  }
+}

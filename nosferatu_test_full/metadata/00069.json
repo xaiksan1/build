@@ -1,0 +1,37 @@
+{
+  "name": "Agent Alpha Mage Core",
+  "description": "Harvests energy from forgotten server farms. Specialized in Decryption operations.",
+  "image": "./images/00069.png",
+  "external_url": "https://nosferatu-arena.com/agent/69",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 91
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 86
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 86
+    }
+  ],
+  "properties": {
+    "method_id": "EPIC-0069",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 69
+  }
+}

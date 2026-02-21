@@ -1,0 +1,37 @@
+{
+  "name": "Agent Vortex Wraith Port",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Holding operations.",
+  "image": "./images/00244.png",
+  "external_url": "https://nosferatu-arena.com/agent/244",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 79
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 84
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 84
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0244",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 244
+  }
+}

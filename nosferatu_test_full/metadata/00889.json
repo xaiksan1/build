@@ -1,0 +1,37 @@
+{
+  "name": "Agent Blood Sentinel Mist",
+  "description": "Manipulates the flow of information for the clan. Specialized in Forging operations.",
+  "image": "./images/00889.png",
+  "external_url": "https://nosferatu-arena.com/agent/889",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 74
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 84
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 84
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0889",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 889
+  }
+}

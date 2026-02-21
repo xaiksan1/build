@@ -1,0 +1,19 @@
+{
+  "name": "Agent Thread of Thought",
+  "description": "Maintain coherent reasoning across long contexts by weaving a continuous narrative thread - essential for RAG systems and maintaining consistency in lengthy analyses",
+  "image": "00003.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 99
+    }
+  ]
+}

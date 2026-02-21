@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neon Guardian Core",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Decryption operations.",
+  "image": "./images/00507.png",
+  "external_url": "https://nosferatu-arena.com/agent/507",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 72
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0507",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 507
+  }
+}

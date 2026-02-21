@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neo Architect of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with applyRoughness visualization, request_context routing, and plugin_detection analysis.",
+  "image": "./images/00671.png",
+  "external_url": "https://nosferatu-arena.com/agent/671",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 92
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 95
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 97
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_167",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 671
+  }
+}

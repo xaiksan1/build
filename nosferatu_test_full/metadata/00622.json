@@ -1,0 +1,37 @@
+{
+  "name": "Agent Prime Samurai Rain",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Stealth operations.",
+  "image": "./images/00622.png",
+  "external_url": "https://nosferatu-arena.com/agent/622",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 91
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 91
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0622",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 622
+  }
+}

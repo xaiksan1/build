@@ -1,0 +1,19 @@
+{
+  "name": "Agent Speedrun Optimization",
+  "description": "Find the fastest most efficient path by eliminating waste - perfect when time pressure demands maximum efficiency",
+  "image": "00022.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 84
+    }
+  ]
+}

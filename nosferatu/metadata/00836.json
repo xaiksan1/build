@@ -1,0 +1,37 @@
+{
+  "name": "Agent One Scribe of Critique and Refine",
+  "description": "Systematic review and improvement of drafts. Enhanced with createTextElement visualization, MethodView routing, and branch_fetch analysis.",
+  "image": "./images/00836.png",
+  "external_url": "https://nosferatu-arena.com/agent/836",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 74
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 98
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "COR002_EXP_080",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 836
+  }
+}

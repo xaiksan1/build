@@ -1,0 +1,37 @@
+{
+  "name": "Agent Phantom Ninja Nexus",
+  "description": "Manipulates the flow of information for the clan. Specialized in Infiltration operations.",
+  "image": "./images/00071.png",
+  "external_url": "https://nosferatu-arena.com/agent/71",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 92
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "EPIC-0071",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 71
+  }
+}

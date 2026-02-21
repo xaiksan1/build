@@ -1,0 +1,37 @@
+{
+  "name": "Agent Radiant Matrix of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with applyColor visualization, url_for routing, and symlink_handling analysis.",
+  "image": "./images/00616.png",
+  "external_url": "https://nosferatu-arena.com/agent/616",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 72
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 96
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_112",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 616
+  }
+}

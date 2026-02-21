@@ -1,0 +1,37 @@
+{
+  "name": "Agent What If Scenarios",
+  "description": "Explore alternative realities to understand possibilities and implications - valuable for contingency planning and creative exploration",
+  "image": "./images/01175.png",
+  "external_url": "https://nosferatu-arena.com/agent/1175",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "creative"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "creative"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 92
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "27a6bc53-398c-437c-b5a7-fb4f807cad08",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1175
+  }
+}

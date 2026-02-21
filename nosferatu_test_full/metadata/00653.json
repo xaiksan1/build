@@ -1,0 +1,37 @@
+{
+  "name": "Agent Plasma Node Chrome",
+  "description": "Manipulates the flow of information for the clan. Specialized in Trading operations.",
+  "image": "./images/00653.png",
+  "external_url": "https://nosferatu-arena.com/agent/653",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 70
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 85
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 85
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0653",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 653
+  }
+}

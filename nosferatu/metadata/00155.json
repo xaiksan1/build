@@ -1,0 +1,37 @@
+{
+  "name": "Agent Solar Hand of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with createCircleElement visualization, route routing, and code_quality_analysis analysis.",
+  "image": "./images/00155.png",
+  "external_url": "https://nosferatu-arena.com/agent/155",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 94
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 89
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_155",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 155
+  }
+}

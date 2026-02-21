@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neural Sentinel Socket",
+  "description": "Executes silent operations in the digital shadows. Specialized in Holding operations.",
+  "image": "./images/00972.png",
+  "external_url": "https://nosferatu-arena.com/agent/972",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 88
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0972",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 972
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Nano Daemon of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with loadFromJSON visualization, blueprint_error_handler routing, and ingest_full analysis.",
+  "image": "./images/00612.png",
+  "external_url": "https://nosferatu-arena.com/agent/612",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 93
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 88
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_108",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 612
+  }
+}

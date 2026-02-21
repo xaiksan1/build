@@ -1,0 +1,37 @@
+{
+  "name": "Agent Future Slayer Socket",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Defense operations.",
+  "image": "./images/00886.png",
+  "external_url": "https://nosferatu-arena.com/agent/886",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 82
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0886",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 886
+  }
+}

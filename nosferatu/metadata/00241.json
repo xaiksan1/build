@@ -1,0 +1,37 @@
+{
+  "name": "Agent Spectral Lock of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with embedImage visualization, before_view routing, and gitignore_aware_ingest analysis.",
+  "image": "./images/00241.png",
+  "external_url": "https://nosferatu-arena.com/agent/241",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 83
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 95
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_241",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 241
+  }
+}

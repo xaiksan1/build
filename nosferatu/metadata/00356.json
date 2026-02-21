@@ -1,0 +1,37 @@
+{
+  "name": "Agent Archaic Nexus of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with renderScene visualization, view_decorators routing, and limit_checking analysis.",
+  "image": "./images/00356.png",
+  "external_url": "https://nosferatu-arena.com/agent/356",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 93
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 88
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_104",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 356
+  }
+}

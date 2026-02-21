@@ -1,0 +1,37 @@
+{
+  "name": "Agent One Guardian of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with clearSelection visualization, SessionInterface routing, and malware_signature_check analysis.",
+  "image": "./images/00604.png",
+  "external_url": "https://nosferatu-arena.com/agent/604",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 81
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 97
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_100",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 604
+  }
+}

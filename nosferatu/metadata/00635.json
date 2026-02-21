@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neo Construct of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with applyShadow visualization, SecureCookieSession routing, and pattern_optimization analysis.",
+  "image": "./images/00635.png",
+  "external_url": "https://nosferatu-arena.com/agent/635",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 94
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_131",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 635
+  }
+}

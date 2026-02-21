@@ -1,0 +1,37 @@
+{
+  "name": "Agent Echo Weaver Matrix",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Forging operations.",
+  "image": "./images/01225.png",
+  "external_url": "https://nosferatu-arena.com/agent/1225",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 74
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1225",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1225
+  }
+}

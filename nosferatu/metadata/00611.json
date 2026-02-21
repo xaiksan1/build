@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neo Oracle of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with dragElements visualization, stream_template routing, and infrastructure_code_ingest analysis.",
+  "image": "./images/00611.png",
+  "external_url": "https://nosferatu-arena.com/agent/611",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 85
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 97
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 95
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_107",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 611
+  }
+}

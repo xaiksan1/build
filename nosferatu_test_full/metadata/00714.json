@@ -1,0 +1,37 @@
+{
+  "name": "Agent Ancient Oracle Port",
+  "description": "Harvests energy from forgotten server farms. Specialized in Mining operations.",
+  "image": "./images/00714.png",
+  "external_url": "https://nosferatu-arena.com/agent/714",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Mining"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Mining"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 86
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 91
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0714",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 714
+  }
+}

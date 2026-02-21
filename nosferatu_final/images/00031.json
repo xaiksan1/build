@@ -1,0 +1,19 @@
+{
+  "name": "Agent Challenge from Critical Perspective",
+  "description": "Play devil's advocate to stress-test ideas and find weaknesses - essential for overcoming groupthink and building robust solutions",
+  "image": "00031.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 81
+    }
+  ]
+}

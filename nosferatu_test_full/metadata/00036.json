@@ -1,0 +1,37 @@
+{
+  "name": "Agent Phantom Miner Nexus",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Encryption operations.",
+  "image": "./images/00036.png",
+  "external_url": "https://nosferatu-arena.com/agent/36",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 82
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 87
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "EPIC-0036",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 36
+  }
+}

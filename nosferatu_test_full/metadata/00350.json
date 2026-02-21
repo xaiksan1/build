@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neon Ninja Circuit",
+  "description": "Harvests energy from forgotten server farms. Specialized in Assault operations.",
+  "image": "./images/00350.png",
+  "external_url": "https://nosferatu-arena.com/agent/350",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 72
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0350",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 350
+  }
+}

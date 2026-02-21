@@ -1,0 +1,19 @@
+{
+  "name": "Agent Plasma Drifter Chrome",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Infiltration operations.",
+  "image": "00977.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 84
+    }
+  ]
+}

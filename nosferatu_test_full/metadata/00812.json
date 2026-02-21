@@ -1,0 +1,37 @@
+{
+  "name": "Agent Blood Knight Script",
+  "description": "Manipulates the flow of information for the clan. Specialized in Trading operations.",
+  "image": "./images/00812.png",
+  "external_url": "https://nosferatu-arena.com/agent/812",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 75
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 80
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0812",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 812
+  }
+}

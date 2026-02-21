@@ -1,0 +1,37 @@
+{
+  "name": "Agent Alpha Ronin Steel",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Stealth operations.",
+  "image": "./images/01139.png",
+  "external_url": "https://nosferatu-arena.com/agent/1139",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 87
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1139",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1139
+  }
+}

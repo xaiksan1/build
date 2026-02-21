@@ -1,0 +1,37 @@
+{
+  "name": "Agent Ancient Oracle Socket",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Decryption operations.",
+  "image": "./images/00874.png",
+  "external_url": "https://nosferatu-arena.com/agent/874",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 85
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 90
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0874",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 874
+  }
+}

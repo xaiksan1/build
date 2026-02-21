@@ -1,0 +1,37 @@
+{
+  "name": "Agent Prime Node Logic",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Encryption operations.",
+  "image": "./images/00504.png",
+  "external_url": "https://nosferatu-arena.com/agent/504",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 84
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 89
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 89
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0504",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 504
+  }
+}

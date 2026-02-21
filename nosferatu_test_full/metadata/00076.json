@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neural Slayer Data",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Infiltration operations.",
+  "image": "./images/00076.png",
+  "external_url": "https://nosferatu-arena.com/agent/76",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 92
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "EPIC-0076",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 76
+  }
+}

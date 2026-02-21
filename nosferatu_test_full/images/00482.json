@@ -1,0 +1,19 @@
+{
+  "name": "Agent Techno Slayer Storm",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Encryption operations.",
+  "image": "00482.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 93
+    }
+  ]
+}

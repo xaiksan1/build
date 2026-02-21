@@ -1,0 +1,37 @@
+{
+  "name": "Agent Void Key Protocol",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Defense operations.",
+  "image": "./images/00688.png",
+  "external_url": "https://nosferatu-arena.com/agent/688",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 92
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 87
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0688",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 688
+  }
+}

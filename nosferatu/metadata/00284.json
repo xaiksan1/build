@@ -1,0 +1,37 @@
+{
+  "name": "Agent Divine Hand of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with createShape visualization, errorhandler routing, and branch_fetch analysis.",
+  "image": "./images/00284.png",
+  "external_url": "https://nosferatu-arena.com/agent/284",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 91
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 97
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 86
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_032",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 284
+  }
+}

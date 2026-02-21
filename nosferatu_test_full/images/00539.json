@@ -1,0 +1,19 @@
+{
+  "name": "Agent Neural Samurai Code",
+  "description": "Executes silent operations in the digital shadows. Specialized in Decryption operations.",
+  "image": "00539.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 85
+    }
+  ]
+}

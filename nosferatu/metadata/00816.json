@@ -1,0 +1,37 @@
+{
+  "name": "Agent Giga Phantom of Critique and Refine",
+  "description": "Systematic review and improvement of drafts. Enhanced with exportToPNG visualization, jsonify routing, and docker_config_ingest analysis.",
+  "image": "./images/00816.png",
+  "external_url": "https://nosferatu-arena.com/agent/816",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 70
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 95
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 95
+    }
+  ],
+  "properties": {
+    "method_id": "COR002_EXP_060",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 816
+  }
+}

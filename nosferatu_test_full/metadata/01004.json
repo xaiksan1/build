@@ -1,0 +1,37 @@
+{
+  "name": "Agent Digital Mage Socket",
+  "description": "Harvests energy from forgotten server farms. Specialized in Synthesis operations.",
+  "image": "./images/01004.png",
+  "external_url": "https://nosferatu-arena.com/agent/1004",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 83
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1004",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1004
+  }
+}

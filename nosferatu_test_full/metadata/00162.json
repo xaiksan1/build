@@ -1,0 +1,37 @@
+{
+  "name": "Agent Cyber Sentinel Pipe",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Assault operations.",
+  "image": "./images/00162.png",
+  "external_url": "https://nosferatu-arena.com/agent/162",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 77
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0162",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 162
+  }
+}

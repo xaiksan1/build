@@ -1,0 +1,37 @@
+{
+  "name": "Agent Cryptic Chain Steel",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Encryption operations.",
+  "image": "./images/01125.png",
+  "external_url": "https://nosferatu-arena.com/agent/1125",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 71
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 81
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 81
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1125",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1125
+  }
+}

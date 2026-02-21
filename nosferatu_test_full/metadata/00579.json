@@ -1,0 +1,37 @@
+{
+  "name": "Agent Obsidian Block Chrome",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Analysis operations.",
+  "image": "./images/00579.png",
+  "external_url": "https://nosferatu-arena.com/agent/579",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 85
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 95
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 85
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0579",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 579
+  }
+}

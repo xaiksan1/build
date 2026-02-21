@@ -1,0 +1,37 @@
+{
+  "name": "Agent Zero Drifter Stream",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Decryption operations.",
+  "image": "./images/01003.png",
+  "external_url": "https://nosferatu-arena.com/agent/1003",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 71
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 86
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 86
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1003",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1003
+  }
+}

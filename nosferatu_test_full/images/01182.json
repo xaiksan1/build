@@ -1,0 +1,19 @@
+{
+  "name": "Agent Flux Drifter Socket",
+  "description": "Executes silent operations in the digital shadows. Specialized in Analysis operations.",
+  "image": "01182.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 83
+    }
+  ]
+}

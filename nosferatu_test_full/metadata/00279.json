@@ -1,0 +1,37 @@
+{
+  "name": "Agent Zero Node Protocol",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Holding operations.",
+  "image": "./images/00279.png",
+  "external_url": "https://nosferatu-arena.com/agent/279",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 75
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 85
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 85
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0279",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 279
+  }
+}

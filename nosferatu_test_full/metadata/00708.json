@@ -1,0 +1,37 @@
+{
+  "name": "Agent Flux Link Code",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Decryption operations.",
+  "image": "./images/00708.png",
+  "external_url": "https://nosferatu-arena.com/agent/708",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 78
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 88
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 88
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0708",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 708
+  }
+}

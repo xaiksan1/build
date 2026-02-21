@@ -1,0 +1,37 @@
+{
+  "name": "Agent Fluid Oracle of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with createLineElement visualization, send_file routing, and code_quality_analysis analysis.",
+  "image": "./images/00129.png",
+  "external_url": "https://nosferatu-arena.com/agent/129",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 75
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_129",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 129
+  }
+}

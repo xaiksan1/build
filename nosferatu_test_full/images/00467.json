@@ -1,0 +1,19 @@
+{
+  "name": "Agent Vortex Hunter Ice",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Infiltration operations.",
+  "image": "00467.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 92
+    }
+  ]
+}

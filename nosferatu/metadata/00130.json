@@ -1,0 +1,37 @@
+{
+  "name": "Agent Spectral Avatar of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with transformElements visualization, session routing, and supply_chain_audit analysis.",
+  "image": "./images/00130.png",
+  "external_url": "https://nosferatu-arena.com/agent/130",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 77
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_130",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 130
+  }
+}

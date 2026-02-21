@@ -1,0 +1,19 @@
+{
+  "name": "Agent Void Guardian Code",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Encryption operations.",
+  "image": "01162.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 86
+    }
+  ]
+}

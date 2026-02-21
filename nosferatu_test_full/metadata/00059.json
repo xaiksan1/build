@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neural Wraith Shell",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Trading operations.",
+  "image": "./images/00059.png",
+  "external_url": "https://nosferatu-arena.com/agent/59",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 75
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 85
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 85
+    }
+  ],
+  "properties": {
+    "method_id": "EPIC-0059",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 59
+  }
+}

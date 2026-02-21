@@ -1,0 +1,19 @@
+{
+  "name": "Agent Ghost Daemon Stream",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Analysis operations.",
+  "image": "00203.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 92
+    }
+  ]
+}

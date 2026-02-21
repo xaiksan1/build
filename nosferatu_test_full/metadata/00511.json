@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neural Daemon Socket",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Trading operations.",
+  "image": "./images/00511.png",
+  "external_url": "https://nosferatu-arena.com/agent/511",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 82
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 87
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0511",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 511
+  }
+}

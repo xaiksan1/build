@@ -1,0 +1,19 @@
+{
+  "name": "Agent Neon Hacker Bios",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Decryption operations.",
+  "image": "00665.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 93
+    }
+  ]
+}

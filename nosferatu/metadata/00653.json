@@ -1,0 +1,37 @@
+{
+  "name": "Agent Fluid Weaver of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with deepCopy visualization, SessionInterface routing, and changelog_extract analysis.",
+  "image": "./images/00653.png",
+  "external_url": "https://nosferatu-arena.com/agent/653",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 96
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 96
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 88
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_149",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 653
+  }
+}

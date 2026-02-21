@@ -1,0 +1,19 @@
+{
+  "name": "Agent Stakeholder Round Table",
+  "description": "Convene multiple personas to contribute diverse perspectives - essential for requirements gathering and finding balanced solutions across competing interests",
+  "image": "00007.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 80
+    }
+  ]
+}

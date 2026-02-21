@@ -1,0 +1,37 @@
+{
+  "name": "Agent Stakeholder Round Table",
+  "description": "Convene multiple personas to contribute diverse perspectives - essential for requirements gathering and finding balanced solutions across competing interests",
+  "image": "./images/00007.png",
+  "external_url": "https://nosferatu-arena.com/agent/7",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Type",
+      "value": ""
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 70
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 80
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "Stakeholder Round Table",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 7
+  }
+}

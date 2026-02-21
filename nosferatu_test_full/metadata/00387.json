@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neon Coder Socket",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Assault operations.",
+  "image": "./images/00387.png",
+  "external_url": "https://nosferatu-arena.com/agent/387",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 71
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 91
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0387",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 387
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Agent Ancient Block Network",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Defense operations.",
+  "image": "01019.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 82
+    }
+  ]
+}

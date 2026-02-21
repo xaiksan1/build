@@ -1,0 +1,37 @@
+{
+  "name": "Agent Flux Guardian of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with wrapText visualization, after_view routing, and format_tree analysis.",
+  "image": "./images/00383.png",
+  "external_url": "https://nosferatu-arena.com/agent/383",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 83
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 88
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_131",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 383
+  }
+}

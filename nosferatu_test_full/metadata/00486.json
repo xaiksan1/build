@@ -1,0 +1,37 @@
+{
+  "name": "Agent Zero Token Stream",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Holding operations.",
+  "image": "./images/00486.png",
+  "external_url": "https://nosferatu-arena.com/agent/486",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 81
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 91
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0486",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 486
+  }
+}

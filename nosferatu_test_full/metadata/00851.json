@@ -1,0 +1,37 @@
+{
+  "name": "Agent Abyssal Miner Port",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Encryption operations.",
+  "image": "./images/00851.png",
+  "external_url": "https://nosferatu-arena.com/agent/851",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 85
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 80
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0851",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 851
+  }
+}

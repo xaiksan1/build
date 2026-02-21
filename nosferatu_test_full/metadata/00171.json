@@ -1,0 +1,37 @@
+{
+  "name": "Agent Alpha Vampire Kernel",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Infiltration operations.",
+  "image": "./images/00171.png",
+  "external_url": "https://nosferatu-arena.com/agent/171",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 75
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 80
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0171",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 171
+  }
+}

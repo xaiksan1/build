@@ -1,0 +1,19 @@
+{
+  "name": "Agent Phantom Validator Grid",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Decryption operations.",
+  "image": "00849.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 92
+    }
+  ]
+}

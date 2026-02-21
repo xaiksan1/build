@@ -1,0 +1,37 @@
+{
+  "name": "Agent Failure Mode Analysis",
+  "description": "Systematically explore how each component could fail - critical for reliability engineering and safety-critical systems",
+  "image": "./images/00032.png",
+  "external_url": "https://nosferatu-arena.com/agent/32",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Type",
+      "value": ""
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 77
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 97
+    }
+  ],
+  "properties": {
+    "method_id": "Failure Mode Analysis",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 32
+  }
+}

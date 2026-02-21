@@ -1,0 +1,37 @@
+{
+  "name": "Agent Gothic Slayer Port",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Synthesis operations.",
+  "image": "./images/00837.png",
+  "external_url": "https://nosferatu-arena.com/agent/837",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 70
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 80
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0837",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 837
+  }
+}

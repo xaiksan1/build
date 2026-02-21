@@ -1,0 +1,37 @@
+{
+  "name": "Agent Lunar Phantom of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with distributeElements visualization, Blueprint routing, and multi_branch_clone analysis.",
+  "image": "./images/00453.png",
+  "external_url": "https://nosferatu-arena.com/agent/453",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 78
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 88
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_201",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 453
+  }
+}

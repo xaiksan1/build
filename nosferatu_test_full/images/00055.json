@@ -1,0 +1,19 @@
+{
+  "name": "Agent Abyssal Vampire Protocol",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Defense operations.",
+  "image": "00055.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 88
+    }
+  ]
+}

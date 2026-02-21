@@ -1,0 +1,19 @@
+{
+  "name": "Agent Cryptic Vampire Grid",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Decryption operations.",
+  "image": "00686.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 85
+    }
+  ]
+}

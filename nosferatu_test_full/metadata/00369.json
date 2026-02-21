@@ -1,0 +1,37 @@
+{
+  "name": "Agent Blood Validator Wave",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Holding operations.",
+  "image": "./images/00369.png",
+  "external_url": "https://nosferatu-arena.com/agent/369",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 81
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 81
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 81
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0369",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 369
+  }
+}

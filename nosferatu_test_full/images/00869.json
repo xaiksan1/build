@@ -1,0 +1,19 @@
+{
+  "name": "Agent Plasma Asset Mist",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Defense operations.",
+  "image": "00869.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 92
+    }
+  ]
+}

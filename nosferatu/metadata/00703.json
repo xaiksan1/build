@@ -1,0 +1,37 @@
+{
+  "name": "Agent Quantum Mind of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with exportToPNG visualization, before_request routing, and disaster_recovery_detect analysis.",
+  "image": "./images/00703.png",
+  "external_url": "https://nosferatu-arena.com/agent/703",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 82
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 96
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_199",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 703
+  }
+}

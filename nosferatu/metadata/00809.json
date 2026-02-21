@@ -1,0 +1,37 @@
+{
+  "name": "Agent Meta Architect of Critique and Refine",
+  "description": "Systematic review and improvement of drafts. Enhanced with applyColor visualization, add_url_rule routing, and license_compatibility analysis.",
+  "image": "./images/00809.png",
+  "external_url": "https://nosferatu-arena.com/agent/809",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 76
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 96
+    }
+  ],
+  "properties": {
+    "method_id": "COR002_EXP_053",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 809
+  }
+}

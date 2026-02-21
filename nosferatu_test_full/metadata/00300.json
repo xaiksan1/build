@@ -1,0 +1,37 @@
+{
+  "name": "Agent Alpha Walker Script",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Infiltration operations.",
+  "image": "./images/00300.png",
+  "external_url": "https://nosferatu-arena.com/agent/300",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 86
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 86
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 86
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0300",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 300
+  }
+}

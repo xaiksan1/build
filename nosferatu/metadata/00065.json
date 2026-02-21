@@ -1,0 +1,37 @@
+{
+  "name": "Agent Flux Vector of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with applyFill visualization, after_app_request routing, and recursive_ingestion analysis.",
+  "image": "./images/00065.png",
+  "external_url": "https://nosferatu-arena.com/agent/65",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 91
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 86
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_065",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 65
+  }
+}

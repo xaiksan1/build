@@ -1,0 +1,37 @@
+{
+  "name": "Agent Final Eye of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with selectElements visualization, send_file routing, and module_dependency_tree analysis.",
+  "image": "./images/00312.png",
+  "external_url": "https://nosferatu-arena.com/agent/312",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 89
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_060",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 312
+  }
+}

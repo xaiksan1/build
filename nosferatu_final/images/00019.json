@@ -1,0 +1,19 @@
+{
+  "name": "Agent Feynman Technique",
+  "description": "Explain complex concepts simply as if teaching a child - the ultimate test of true understanding and excellent for knowledge transfer",
+  "image": "00019.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 86
+    }
+  ]
+}

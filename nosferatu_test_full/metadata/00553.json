@@ -1,0 +1,37 @@
+{
+  "name": "Agent Abyssal Specter Chrome",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Synthesis operations.",
+  "image": "./images/00553.png",
+  "external_url": "https://nosferatu-arena.com/agent/553",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 92
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0553",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 553
+  }
+}

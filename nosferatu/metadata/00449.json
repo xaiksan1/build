@@ -1,0 +1,37 @@
+{
+  "name": "Agent Infernal Cipher of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with createLineElement visualization, after_request routing, and environment_ingest analysis.",
+  "image": "./images/00449.png",
+  "external_url": "https://nosferatu-arena.com/agent/449",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 91
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 81
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_197",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 449
+  }
+}

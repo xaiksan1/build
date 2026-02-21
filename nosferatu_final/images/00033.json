@@ -1,0 +1,19 @@
+{
+  "name": "Agent Pre-mortem Analysis",
+  "description": "Imagine future failure then work backwards to prevent it - powerful technique for risk mitigation before major launches",
+  "image": "00033.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 86
+    }
+  ]
+}

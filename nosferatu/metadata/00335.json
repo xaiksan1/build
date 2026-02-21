@@ -1,0 +1,37 @@
+{
+  "name": "Agent Spectral Lock of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with applyShadow visualization, Response routing, and hipaa_compliance_check analysis.",
+  "image": "./images/00335.png",
+  "external_url": "https://nosferatu-arena.com/agent/335",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 76
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 97
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 86
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_083",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 335
+  }
+}

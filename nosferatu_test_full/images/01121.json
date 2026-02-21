@@ -1,0 +1,19 @@
+{
+  "name": "Agent Digital Slayer Code",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Mining operations.",
+  "image": "01121.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 91
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Agent Ancient Ronin Core",
+  "description": "Harvests energy from forgotten server farms. Specialized in Analysis operations.",
+  "image": "00675.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 92
+    }
+  ]
+}

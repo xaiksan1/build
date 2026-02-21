@@ -1,0 +1,19 @@
+{
+  "name": "Agent Hollow Miner Hub",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Defense operations.",
+  "image": "00034.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 83
+    }
+  ]
+}

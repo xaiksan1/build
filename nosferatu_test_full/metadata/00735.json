@@ -1,0 +1,37 @@
+{
+  "name": "Agent Shadow Link Bios",
+  "description": "Executes silent operations in the digital shadows. Specialized in Holding operations.",
+  "image": "./images/00735.png",
+  "external_url": "https://nosferatu-arena.com/agent/735",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 78
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0735",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 735
+  }
+}

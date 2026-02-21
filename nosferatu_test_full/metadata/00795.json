@@ -1,0 +1,37 @@
+{
+  "name": "Agent Cryptic Lich Network",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Stealth operations.",
+  "image": "./images/00795.png",
+  "external_url": "https://nosferatu-arena.com/agent/795",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 78
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0795",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 795
+  }
+}

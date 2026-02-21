@@ -1,0 +1,37 @@
+{
+  "name": "Agent Future Hacker Matrix",
+  "description": "Executes silent operations in the digital shadows. Specialized in Encryption operations.",
+  "image": "./images/00696.png",
+  "external_url": "https://nosferatu-arena.com/agent/696",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 76
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 81
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 81
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0696",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 696
+  }
+}

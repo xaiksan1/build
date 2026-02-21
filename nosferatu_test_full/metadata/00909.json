@@ -1,0 +1,37 @@
+{
+  "name": "Agent Vortex Ninja Socket",
+  "description": "Manipulates the flow of information for the clan. Specialized in Infiltration operations.",
+  "image": "./images/00909.png",
+  "external_url": "https://nosferatu-arena.com/agent/909",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 77
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0909",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 909
+  }
+}

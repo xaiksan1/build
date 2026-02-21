@@ -1,0 +1,37 @@
+{
+  "name": "Agent Echo Block Core",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Decryption operations.",
+  "image": "./images/00741.png",
+  "external_url": "https://nosferatu-arena.com/agent/741",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 78
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 83
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0741",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 741
+  }
+}

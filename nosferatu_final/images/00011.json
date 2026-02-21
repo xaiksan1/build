@@ -1,0 +1,19 @@
+{
+  "name": "Agent Critique and Refine",
+  "description": "Systematic review to identify strengths and weaknesses then improve - standard quality check for drafts needing polish and enhancement",
+  "image": "00011.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 98
+    }
+  ]
+}

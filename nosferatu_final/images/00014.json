@@ -1,0 +1,19 @@
+{
+  "name": "Agent 5 Whys Deep Dive",
+  "description": "Repeatedly ask why to drill down to root causes - simple but powerful for understanding failures and fixing problems at their source",
+  "image": "00014.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 86
+    }
+  ]
+}

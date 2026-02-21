@@ -1,0 +1,37 @@
+{
+  "name": "Agent Quantum Matrix of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with applyRotation visualization, Response routing, and depth_limited_ingest analysis.",
+  "image": "./images/00025.png",
+  "external_url": "https://nosferatu-arena.com/agent/25",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 93
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_025",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 25
+  }
+}

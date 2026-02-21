@@ -1,0 +1,37 @@
+{
+  "name": "Agent Kinetic Architect of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with createArrowElement visualization, teardown_request routing, and endpoint_extraction analysis.",
+  "image": "./images/00742.png",
+  "external_url": "https://nosferatu-arena.com/agent/742",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 78
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 95
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_238",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 742
+  }
+}

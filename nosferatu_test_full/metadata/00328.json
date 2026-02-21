@@ -1,0 +1,37 @@
+{
+  "name": "Agent Zero Reaper Stream",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Analysis operations.",
+  "image": "./images/00328.png",
+  "external_url": "https://nosferatu-arena.com/agent/328",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 94
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 99
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 89
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0328",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 328
+  }
+}

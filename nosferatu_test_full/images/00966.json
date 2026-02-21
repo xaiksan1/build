@@ -1,0 +1,19 @@
+{
+  "name": "Agent Neon Ninja Drive",
+  "description": "Harvests energy from forgotten server farms. Specialized in Encryption operations.",
+  "image": "00966.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 93
+    }
+  ]
+}

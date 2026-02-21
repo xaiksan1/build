@@ -1,0 +1,37 @@
+{
+  "name": "Agent Giga Weaver of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with loadImage visualization, test_client routing, and security_audit_ingest analysis.",
+  "image": "./images/00219.png",
+  "external_url": "https://nosferatu-arena.com/agent/219",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 76
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_219",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 219
+  }
+}

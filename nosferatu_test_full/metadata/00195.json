@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neural Token Storm",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Infiltration operations.",
+  "image": "./images/00195.png",
+  "external_url": "https://nosferatu-arena.com/agent/195",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 86
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 81
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 81
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0195",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 195
+  }
+}

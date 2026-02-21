@@ -1,0 +1,37 @@
+{
+  "name": "Agent Abyssal Oracle Kernel",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Infiltration operations.",
+  "image": "./images/00355.png",
+  "external_url": "https://nosferatu-arena.com/agent/355",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 75
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 80
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0355",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 355
+  }
+}

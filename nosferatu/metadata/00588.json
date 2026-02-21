@@ -1,0 +1,37 @@
+{
+  "name": "Agent Prime Eye of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with isPointInCircle visualization, Flask routing, and format_summary analysis.",
+  "image": "./images/00588.png",
+  "external_url": "https://nosferatu-arena.com/agent/588",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 74
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 96
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_084",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 588
+  }
+}

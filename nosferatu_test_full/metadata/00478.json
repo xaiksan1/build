@@ -1,0 +1,37 @@
+{
+  "name": "Agent Techno Hacker Socket",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Holding operations.",
+  "image": "./images/00478.png",
+  "external_url": "https://nosferatu-arena.com/agent/478",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 89
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 84
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 84
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0478",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 478
+  }
+}

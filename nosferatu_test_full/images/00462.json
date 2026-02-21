@@ -1,0 +1,19 @@
+{
+  "name": "Agent Flux Slayer Logic",
+  "description": "Harvests energy from forgotten server farms. Specialized in Trading operations.",
+  "image": "00462.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 93
+    }
+  ]
+}

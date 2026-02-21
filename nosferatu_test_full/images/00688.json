@@ -1,0 +1,19 @@
+{
+  "name": "Agent Void Key Protocol",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Defense operations.",
+  "image": "00688.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 87
+    }
+  ]
+}

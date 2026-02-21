@@ -1,0 +1,37 @@
+{
+  "name": "Agent Ghost Ninja Fire",
+  "description": "Executes silent operations in the digital shadows. Specialized in Analysis operations.",
+  "image": "./images/00842.png",
+  "external_url": "https://nosferatu-arena.com/agent/842",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 72
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0842",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 842
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Ancient Specter Mist",
+  "description": "Manipulates the flow of information for the clan. Specialized in Stealth operations.",
+  "image": "./images/00213.png",
+  "external_url": "https://nosferatu-arena.com/agent/213",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 71
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 91
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0213",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 213
+  }
+}

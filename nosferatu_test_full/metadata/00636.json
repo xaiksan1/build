@@ -1,0 +1,37 @@
+{
+  "name": "Agent Shadow Sentinel Core",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Analysis operations.",
+  "image": "./images/00636.png",
+  "external_url": "https://nosferatu-arena.com/agent/636",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 80
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0636",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 636
+  }
+}

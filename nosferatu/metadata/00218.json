@@ -1,0 +1,37 @@
+{
+  "name": "Agent Solid Eye of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with flipElements visualization, context_processor routing, and dependency_ingest analysis.",
+  "image": "./images/00218.png",
+  "external_url": "https://nosferatu-arena.com/agent/218",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 82
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 98
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_218",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 218
+  }
+}

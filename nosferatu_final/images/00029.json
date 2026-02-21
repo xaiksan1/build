@@ -1,0 +1,19 @@
+{
+  "name": "Agent Lessons Learned Extraction",
+  "description": "Systematically identify key takeaways and actionable improvements - essential for knowledge transfer and continuous improvement",
+  "image": "00029.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 99
+    }
+  ]
+}

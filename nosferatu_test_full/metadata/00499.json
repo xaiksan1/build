@@ -1,0 +1,37 @@
+{
+  "name": "Agent Night Hash Chrome",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Trading operations.",
+  "image": "./images/00499.png",
+  "external_url": "https://nosferatu-arena.com/agent/499",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 70
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 80
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0499",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 499
+  }
+}

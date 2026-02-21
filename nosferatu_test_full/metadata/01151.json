@@ -1,0 +1,37 @@
+{
+  "name": "Agent Alpha Chain Mist",
+  "description": "Manipulates the flow of information for the clan. Specialized in Synthesis operations.",
+  "image": "./images/01151.png",
+  "external_url": "https://nosferatu-arena.com/agent/1151",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 70
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 85
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 85
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1151",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1151
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Night Stalker Bios",
+  "description": "Harvests energy from forgotten server farms. Specialized in Analysis operations.",
+  "image": "./images/01255.png",
+  "external_url": "https://nosferatu-arena.com/agent/1255",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 76
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 86
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1255",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1255
+  }
+}

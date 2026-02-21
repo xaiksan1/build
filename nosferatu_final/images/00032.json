@@ -1,0 +1,19 @@
+{
+  "name": "Agent Failure Mode Analysis",
+  "description": "Systematically explore how each component could fail - critical for reliability engineering and safety-critical systems",
+  "image": "00032.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 97
+    }
+  ]
+}

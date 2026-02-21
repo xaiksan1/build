@@ -1,0 +1,19 @@
+{
+  "name": "Agent Echo Reaper Nexus",
+  "description": "Harvests energy from forgotten server farms. Specialized in Mining operations.",
+  "image": "00657.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 87
+    }
+  ]
+}

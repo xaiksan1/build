@@ -1,0 +1,19 @@
+{
+  "name": "Agent Crimson Token System",
+  "description": "Harvests energy from forgotten server farms. Specialized in Infiltration operations.",
+  "image": "00901.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 90
+    }
+  ]
+}

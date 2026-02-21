@@ -1,0 +1,37 @@
+{
+  "name": "Agent Zero Knight Shell",
+  "description": "Harvests energy from forgotten server farms. Specialized in Synthesis operations.",
+  "image": "./images/00148.png",
+  "external_url": "https://nosferatu-arena.com/agent/148",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 78
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 88
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 88
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0148",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 148
+  }
+}

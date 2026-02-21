@@ -1,0 +1,37 @@
+{
+  "name": "Agent Spectral Hacker Rain",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Forging operations.",
+  "image": "./images/00545.png",
+  "external_url": "https://nosferatu-arena.com/agent/545",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 78
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 83
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0545",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 545
+  }
+}

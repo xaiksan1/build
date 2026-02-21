@@ -1,0 +1,19 @@
+{
+  "name": "Agent Future Chain Data",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Assault operations.",
+  "image": "00912.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 80
+    }
+  ]
+}

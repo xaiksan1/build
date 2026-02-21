@@ -1,0 +1,19 @@
+{
+  "name": "Agent Ghost Specter Bios",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Assault operations.",
+  "image": "00866.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 82
+    }
+  ]
+}

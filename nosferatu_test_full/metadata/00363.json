@@ -1,0 +1,37 @@
+{
+  "name": "Agent Future Hash Hub",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Infiltration operations.",
+  "image": "./images/00363.png",
+  "external_url": "https://nosferatu-arena.com/agent/363",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 82
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0363",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 363
+  }
+}

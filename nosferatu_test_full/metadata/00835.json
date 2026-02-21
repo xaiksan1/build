@@ -1,0 +1,37 @@
+{
+  "name": "Agent Night Knight Shell",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Defense operations.",
+  "image": "./images/00835.png",
+  "external_url": "https://nosferatu-arena.com/agent/835",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 93
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 83
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0835",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 835
+  }
+}

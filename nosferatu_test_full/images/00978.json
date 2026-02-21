@@ -1,0 +1,19 @@
+{
+  "name": "Agent Omega Ronin Core",
+  "description": "Executes silent operations in the digital shadows. Specialized in Synthesis operations.",
+  "image": "00978.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 86
+    }
+  ]
+}

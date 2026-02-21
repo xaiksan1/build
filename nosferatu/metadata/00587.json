@@ -1,0 +1,37 @@
+{
+  "name": "Agent Kinetic Cipher of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with isWithinBounds visualization, after_request routing, and ecosystem_map analysis.",
+  "image": "./images/00587.png",
+  "external_url": "https://nosferatu-arena.com/agent/587",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 75
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_083",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 587
+  }
+}

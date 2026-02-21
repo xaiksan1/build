@@ -1,0 +1,37 @@
+{
+  "name": "Agent Zero Shield of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with generateId visualization, test_request_context routing, and parse_local analysis.",
+  "image": "./images/00344.png",
+  "external_url": "https://nosferatu-arena.com/agent/344",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 90
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 97
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 95
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_092",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 344
+  }
+}

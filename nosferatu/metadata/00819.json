@@ -1,0 +1,37 @@
+{
+  "name": "Agent Lucid Mind of Critique and Refine",
+  "description": "Systematic review and improvement of drafts. Enhanced with isWithinBounds visualization, MethodView routing, and vulnerability_scan analysis.",
+  "image": "./images/00819.png",
+  "external_url": "https://nosferatu-arena.com/agent/819",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 89
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 99
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 99
+    }
+  ],
+  "properties": {
+    "method_id": "COR002_EXP_063",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 819
+  }
+}

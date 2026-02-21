@@ -1,0 +1,19 @@
+{
+  "name": "Agent Shadow Drifter Drive",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Decryption operations.",
+  "image": "00288.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 91
+    }
+  ]
+}

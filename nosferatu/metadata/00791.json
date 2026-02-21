@@ -1,0 +1,37 @@
+{
+  "name": "Agent Hyper Core of Critique and Refine",
+  "description": "Systematic review and improvement of drafts. Enhanced with arrangeZindex visualization, from_pyfile routing, and hardcoded_credential_detect analysis.",
+  "image": "./images/00791.png",
+  "external_url": "https://nosferatu-arena.com/agent/791",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 70
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "COR002_EXP_035",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 791
+  }
+}

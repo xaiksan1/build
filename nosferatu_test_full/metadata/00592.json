@@ -1,0 +1,37 @@
+{
+  "name": "Agent Plasma Knight Grid",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Decryption operations.",
+  "image": "./images/00592.png",
+  "external_url": "https://nosferatu-arena.com/agent/592",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 92
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 87
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0592",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 592
+  }
+}

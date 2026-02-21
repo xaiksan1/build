@@ -1,0 +1,37 @@
+{
+  "name": "Agent Prime Spectre of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with generateId visualization, run routing, and infrastructure_code_ingest analysis.",
+  "image": "./images/00458.png",
+  "external_url": "https://nosferatu-arena.com/agent/458",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 90
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 96
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_206",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 458
+  }
+}

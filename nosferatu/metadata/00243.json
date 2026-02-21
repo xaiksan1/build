@@ -1,0 +1,37 @@
+{
+  "name": "Agent Solar Key of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with createDiamondElement visualization, errorhandler routing, and system_requirement_extract analysis.",
+  "image": "./images/00243.png",
+  "external_url": "https://nosferatu-arena.com/agent/243",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 84
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 99
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 99
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_243",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 243
+  }
+}

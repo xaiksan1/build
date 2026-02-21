@@ -1,0 +1,19 @@
+{
+  "name": "Agent Neural Link Ice",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Synthesis operations.",
+  "image": "00135.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 89
+    }
+  ]
+}

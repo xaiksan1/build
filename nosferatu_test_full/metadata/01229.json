@@ -1,0 +1,37 @@
+{
+  "name": "Agent Plasma Hash Data",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Encryption operations.",
+  "image": "./images/01229.png",
+  "external_url": "https://nosferatu-arena.com/agent/1229",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 86
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 81
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 81
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1229",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1229
+  }
+}

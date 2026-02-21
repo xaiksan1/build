@@ -1,0 +1,19 @@
+{
+  "name": "Agent Active Recall Testing",
+  "description": "Test understanding without references to verify true knowledge - essential for identifying gaps and reinforcing mastery",
+  "image": "00020.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 88
+    }
+  ]
+}

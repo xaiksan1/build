@@ -1,0 +1,37 @@
+{
+  "name": "Agent Fluid Sentinel of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with createTextElement visualization, app_context routing, and api_discovery_ingest analysis.",
+  "image": "./images/00580.png",
+  "external_url": "https://nosferatu-arena.com/agent/580",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 84
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 97
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_076",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 580
+  }
+}

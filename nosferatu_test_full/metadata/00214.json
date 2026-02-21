@@ -1,0 +1,37 @@
+{
+  "name": "Agent Blood Vampire Cloud",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Synthesis operations.",
+  "image": "./images/00214.png",
+  "external_url": "https://nosferatu-arena.com/agent/214",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 88
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 83
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0214",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 214
+  }
+}

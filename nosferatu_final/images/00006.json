@@ -1,0 +1,19 @@
+{
+  "name": "Agent Reasoning via Planning",
+  "description": "Build a reasoning tree guided by world models and goal states - excellent for strategic planning and sequential decision-making tasks",
+  "image": "00006.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 90
+    }
+  ]
+}

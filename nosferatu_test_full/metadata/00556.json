@@ -1,0 +1,37 @@
+{
+  "name": "Agent Quantum Ninja Fog",
+  "description": "Harvests energy from forgotten server farms. Specialized in Stealth operations.",
+  "image": "./images/00556.png",
+  "external_url": "https://nosferatu-arena.com/agent/556",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 86
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 86
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 86
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0556",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 556
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Agent Techno Weaver Port",
+  "description": "Harvests energy from forgotten server farms. Specialized in Trading operations.",
+  "image": "00487.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 84
+    }
+  ]
+}

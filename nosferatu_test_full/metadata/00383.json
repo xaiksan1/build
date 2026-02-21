@@ -1,0 +1,37 @@
+{
+  "name": "Agent Blood Hunter Wave",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Stealth operations.",
+  "image": "./images/00383.png",
+  "external_url": "https://nosferatu-arena.com/agent/383",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 91
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 86
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 86
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0383",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 383
+  }
+}

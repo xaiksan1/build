@@ -1,0 +1,19 @@
+{
+  "name": "Agent New Game Plus",
+  "description": "Revisit challenges with enhanced capabilities from prior experience - excellent for iterative improvement and mastery building",
+  "image": "00023.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 82
+    }
+  ]
+}

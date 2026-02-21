@@ -1,0 +1,37 @@
+{
+  "name": "Agent Shadow Miner Circuit",
+  "description": "Harvests energy from forgotten server farms. Specialized in Mining operations.",
+  "image": "./images/01109.png",
+  "external_url": "https://nosferatu-arena.com/agent/1109",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Mining"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Mining"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 88
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 88
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 88
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1109",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1109
+  }
+}

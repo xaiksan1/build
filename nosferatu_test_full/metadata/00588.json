@@ -1,0 +1,37 @@
+{
+  "name": "Agent Hollow Weaver Storm",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Stealth operations.",
+  "image": "./images/00588.png",
+  "external_url": "https://nosferatu-arena.com/agent/588",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 90
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 85
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 85
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0588",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 588
+  }
+}

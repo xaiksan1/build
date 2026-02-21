@@ -1,0 +1,19 @@
+{
+  "name": "Agent Gothic Hacker Port",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Mining operations.",
+  "image": "00411.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 87
+    }
+  ]
+}

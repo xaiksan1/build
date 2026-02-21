@@ -1,0 +1,19 @@
+{
+  "name": "Agent Neon Knight Fire",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Holding operations.",
+  "image": "00617.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 94
+    }
+  ]
+}

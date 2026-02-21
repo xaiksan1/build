@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neural Engine of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with createFreeDrawElement visualization, render_template routing, and extension_detection analysis.",
+  "image": "./images/00150.png",
+  "external_url": "https://nosferatu-arena.com/agent/150",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 72
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 97
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 97
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_150",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 150
+  }
+}

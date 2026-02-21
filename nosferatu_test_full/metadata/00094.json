@@ -1,0 +1,37 @@
+{
+  "name": "Agent Techno Key Circuit",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Mining operations.",
+  "image": "./images/00094.png",
+  "external_url": "https://nosferatu-arena.com/agent/94",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Mining"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Mining"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 86
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 86
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 86
+    }
+  ],
+  "properties": {
+    "method_id": "EPIC-0094",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 94
+  }
+}

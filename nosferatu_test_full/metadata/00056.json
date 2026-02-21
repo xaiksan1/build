@@ -1,0 +1,37 @@
+{
+  "name": "Agent Ancient Token Stream",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Infiltration operations.",
+  "image": "./images/00056.png",
+  "external_url": "https://nosferatu-arena.com/agent/56",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 88
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "EPIC-0056",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 56
+  }
+}

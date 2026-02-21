@@ -1,0 +1,37 @@
+{
+  "name": "Agent Flux Ghost of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with measureText visualization, register_blueprint routing, and dependency_resolution analysis.",
+  "image": "./images/00566.png",
+  "external_url": "https://nosferatu-arena.com/agent/566",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 82
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 96
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_062",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 566
+  }
+}

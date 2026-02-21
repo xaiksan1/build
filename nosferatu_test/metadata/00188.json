@@ -1,0 +1,37 @@
+{
+  "name": "Agent SCAMPER Method",
+  "description": "Apply seven creativity lenses (Substitute/Combine/Adapt/Modify/Put/Eliminate/Reverse) - systematic ideation for product innovation and improvement",
+  "image": "./images/00188.png",
+  "external_url": "https://nosferatu-arena.com/agent/188",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "creative"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "creative"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 76
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 86
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 96
+    }
+  ],
+  "properties": {
+    "method_id": "b0bf82f8-8427-4b46-ae9d-d5bea6fec667",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 188
+  }
+}

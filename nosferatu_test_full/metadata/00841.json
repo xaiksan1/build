@@ -1,0 +1,37 @@
+{
+  "name": "Agent Omega Hacker Socket",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Analysis operations.",
+  "image": "./images/00841.png",
+  "external_url": "https://nosferatu-arena.com/agent/841",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 88
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 98
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0841",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 841
+  }
+}

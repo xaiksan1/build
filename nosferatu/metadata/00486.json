@@ -1,0 +1,37 @@
+{
+  "name": "Agent Flux Core of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with embedImage visualization, template_filter routing, and directory_traversal analysis.",
+  "image": "./images/00486.png",
+  "external_url": "https://nosferatu-arena.com/agent/486",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 77
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_234",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 486
+  }
+}

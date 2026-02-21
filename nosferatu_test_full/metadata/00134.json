@@ -1,0 +1,37 @@
+{
+  "name": "Agent Plasma Slayer Circuit",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Holding operations.",
+  "image": "./images/00134.png",
+  "external_url": "https://nosferatu-arena.com/agent/134",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 93
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 88
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 88
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0134",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 134
+  }
+}

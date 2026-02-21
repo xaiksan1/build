@@ -1,0 +1,37 @@
+{
+  "name": "Agent Ancient Lich Wave",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Holding operations.",
+  "image": "./images/00221.png",
+  "external_url": "https://nosferatu-arena.com/agent/221",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 92
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0221",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 221
+  }
+}

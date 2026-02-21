@@ -1,0 +1,19 @@
+{
+  "name": "Agent Hindsight Reflection",
+  "description": "Imagine looking back from the future to gain perspective - powerful for project reviews and extracting wisdom from experience",
+  "image": "00028.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 85
+    }
+  ]
+}

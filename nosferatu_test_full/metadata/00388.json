@@ -1,0 +1,37 @@
+{
+  "name": "Agent Cryptic Samurai Nexus",
+  "description": "Executes silent operations in the digital shadows. Specialized in Trading operations.",
+  "image": "./images/00388.png",
+  "external_url": "https://nosferatu-arena.com/agent/388",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 78
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 88
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 88
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0388",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 388
+  }
+}

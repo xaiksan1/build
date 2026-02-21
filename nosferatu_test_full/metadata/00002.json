@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neon Ninja Hub",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Infiltration operations.",
+  "image": "./images/00002.png",
+  "external_url": "https://nosferatu-arena.com/agent/2",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 76
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 81
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 81
+    }
+  ],
+  "properties": {
+    "method_id": "LEGENDARY-0002",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 2
+  }
+}

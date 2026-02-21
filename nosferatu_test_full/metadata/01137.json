@@ -1,0 +1,37 @@
+{
+  "name": "Agent Echo Weaver Flow",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Stealth operations.",
+  "image": "./images/01137.png",
+  "external_url": "https://nosferatu-arena.com/agent/1137",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 72
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1137",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1137
+  }
+}

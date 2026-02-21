@@ -1,0 +1,37 @@
+{
+  "name": "Agent Omni Titan of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with intersectLine visualization, make_response routing, and database_schema_ingest analysis.",
+  "image": "./images/00202.png",
+  "external_url": "https://nosferatu-arena.com/agent/202",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 88
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 99
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_202",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 202
+  }
+}

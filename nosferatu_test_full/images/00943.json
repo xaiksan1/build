@@ -1,0 +1,19 @@
+{
+  "name": "Agent Dark Validator System",
+  "description": "Executes silent operations in the digital shadows. Specialized in Defense operations.",
+  "image": "00943.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 95
+    }
+  ]
+}

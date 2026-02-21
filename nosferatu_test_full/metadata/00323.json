@@ -1,0 +1,37 @@
+{
+  "name": "Agent Prime Coder Kernel",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Stealth operations.",
+  "image": "./images/00323.png",
+  "external_url": "https://nosferatu-arena.com/agent/323",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 85
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 80
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0323",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 323
+  }
+}

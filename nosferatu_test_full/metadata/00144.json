@@ -1,0 +1,37 @@
+{
+  "name": "Agent Alpha Coder Protocol",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Forging operations.",
+  "image": "./images/00144.png",
+  "external_url": "https://nosferatu-arena.com/agent/144",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 78
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 88
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 88
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0144",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 144
+  }
+}

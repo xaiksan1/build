@@ -1,0 +1,37 @@
+{
+  "name": "Agent Critique and Refine",
+  "description": "Systematic review to identify strengths and weaknesses then improve - standard quality check for drafts needing polish and enhancement",
+  "image": "./images/00545.png",
+  "external_url": "https://nosferatu-arena.com/agent/545",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 80
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 85
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "e8250695-52d8-4cb8-93e0-e89f3089a824",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 545
+  }
+}

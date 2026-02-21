@@ -1,0 +1,19 @@
+{
+  "name": "Agent Techno Vampire Bios",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Analysis operations.",
+  "image": "00190.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 85
+    }
+  ]
+}

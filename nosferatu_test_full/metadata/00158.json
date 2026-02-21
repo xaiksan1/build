@@ -1,0 +1,37 @@
+{
+  "name": "Agent Plasma Ronin Socket",
+  "description": "Manipulates the flow of information for the clan. Specialized in Infiltration operations.",
+  "image": "./images/00158.png",
+  "external_url": "https://nosferatu-arena.com/agent/158",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 91
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 91
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0158",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 158
+  }
+}

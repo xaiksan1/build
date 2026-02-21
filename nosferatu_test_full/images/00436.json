@@ -1,0 +1,19 @@
+{
+  "name": "Agent Ghost Sentinel Circuit",
+  "description": "Harvests energy from forgotten server farms. Specialized in Decryption operations.",
+  "image": "00436.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 88
+    }
+  ]
+}

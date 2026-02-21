@@ -1,0 +1,19 @@
+{
+  "name": "Agent Cryptic Lich Network",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Stealth operations.",
+  "image": "00795.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 93
+    }
+  ]
+}

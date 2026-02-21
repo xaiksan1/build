@@ -1,0 +1,19 @@
+{
+  "name": "Agent Blood Specter Flow",
+  "description": "Harvests energy from forgotten server farms. Specialized in Stealth operations.",
+  "image": "00406.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 80
+    }
+  ]
+}

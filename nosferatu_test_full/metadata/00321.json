@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neural Specter Script",
+  "description": "Executes silent operations in the digital shadows. Specialized in Analysis operations.",
+  "image": "./images/00321.png",
+  "external_url": "https://nosferatu-arena.com/agent/321",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 81
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 99
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 81
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0321",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 321
+  }
+}

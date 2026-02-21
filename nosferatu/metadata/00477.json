@@ -1,0 +1,37 @@
+{
+  "name": "Agent Zero Key of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with alignElements visualization, FlaskClient routing, and license_check analysis.",
+  "image": "./images/00477.png",
+  "external_url": "https://nosferatu-arena.com/agent/477",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 71
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 96
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_225",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 477
+  }
+}

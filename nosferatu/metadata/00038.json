@@ -1,0 +1,37 @@
+{
+  "name": "Agent Divine Weaver of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with clearSelection visualization, template_filter routing, and dependency_resolution analysis.",
+  "image": "./images/00038.png",
+  "external_url": "https://nosferatu-arena.com/agent/38",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 85
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_038",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 38
+  }
+}

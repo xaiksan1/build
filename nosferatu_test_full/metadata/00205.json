@@ -1,0 +1,37 @@
+{
+  "name": "Agent Obsidian Walker Nexus",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Encryption operations.",
+  "image": "./images/00205.png",
+  "external_url": "https://nosferatu-arena.com/agent/205",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 70
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 80
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0205",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 205
+  }
+}

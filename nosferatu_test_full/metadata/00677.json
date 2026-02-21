@@ -1,0 +1,37 @@
+{
+  "name": "Agent Dark Mage Logic",
+  "description": "Harvests energy from forgotten server farms. Specialized in Infiltration operations.",
+  "image": "./images/00677.png",
+  "external_url": "https://nosferatu-arena.com/agent/677",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 76
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 81
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 81
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0677",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 677
+  }
+}

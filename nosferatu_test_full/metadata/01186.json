@@ -1,0 +1,37 @@
+{
+  "name": "Agent Cyber Reaper Fire",
+  "description": "Executes silent operations in the digital shadows. Specialized in Assault operations.",
+  "image": "./images/01186.png",
+  "external_url": "https://nosferatu-arena.com/agent/1186",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 84
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1186",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1186
+  }
+}

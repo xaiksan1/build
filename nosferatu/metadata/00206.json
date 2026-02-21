@@ -1,0 +1,37 @@
+{
+  "name": "Agent Flux Soul of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with intersectLine visualization, test_client routing, and platform_specific_detect analysis.",
+  "image": "./images/00206.png",
+  "external_url": "https://nosferatu-arena.com/agent/206",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 83
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 88
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_206",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 206
+  }
+}

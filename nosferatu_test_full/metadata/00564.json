@@ -1,0 +1,37 @@
+{
+  "name": "Agent Iron Specter Cloud",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Defense operations.",
+  "image": "./images/00564.png",
+  "external_url": "https://nosferatu-arena.com/agent/564",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 94
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 89
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 89
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0564",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 564
+  }
+}

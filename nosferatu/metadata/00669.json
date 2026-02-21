@@ -1,0 +1,37 @@
+{
+  "name": "Agent Plasma Shield of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with changeElementStyle visualization, app_context routing, and code_quality_analysis analysis.",
+  "image": "./images/00669.png",
+  "external_url": "https://nosferatu-arena.com/agent/669",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 79
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_165",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 669
+  }
+}

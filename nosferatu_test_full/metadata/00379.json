@@ -1,0 +1,37 @@
+{
+  "name": "Agent Echo Coder Flow",
+  "description": "Manipulates the flow of information for the clan. Specialized in Mining operations.",
+  "image": "./images/00379.png",
+  "external_url": "https://nosferatu-arena.com/agent/379",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Mining"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Mining"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 73
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0379",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 379
+  }
+}

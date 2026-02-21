@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neon Validator Storm",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Mining operations.",
+  "image": "./images/01221.png",
+  "external_url": "https://nosferatu-arena.com/agent/1221",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Mining"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Mining"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 87
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1221",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1221
+  }
+}

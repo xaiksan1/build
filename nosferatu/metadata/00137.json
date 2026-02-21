@@ -1,0 +1,37 @@
+{
+  "name": "Agent Meta Wraith of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with applyStroke visualization, SecureCookieSession routing, and commit_specific_ingest analysis.",
+  "image": "./images/00137.png",
+  "external_url": "https://nosferatu-arena.com/agent/137",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 70
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 95
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 95
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_137",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 137
+  }
+}

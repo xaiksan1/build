@@ -1,0 +1,37 @@
+{
+  "name": "Agent Spectral Stalker Kernel",
+  "description": "Executes silent operations in the digital shadows. Specialized in Analysis operations.",
+  "image": "./images/00477.png",
+  "external_url": "https://nosferatu-arena.com/agent/477",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 72
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 97
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0477",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 477
+  }
+}

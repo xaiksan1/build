@@ -1,0 +1,37 @@
+{
+  "name": "Agent Blood Chain Network",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Synthesis operations.",
+  "image": "./images/00581.png",
+  "external_url": "https://nosferatu-arena.com/agent/581",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 73
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 83
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0581",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 581
+  }
+}

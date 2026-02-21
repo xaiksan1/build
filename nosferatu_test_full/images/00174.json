@@ -1,0 +1,19 @@
+{
+  "name": "Agent Echo Vampire Grid",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Infiltration operations.",
+  "image": "00174.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 81
+    }
+  ]
+}

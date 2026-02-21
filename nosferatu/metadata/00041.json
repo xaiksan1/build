@@ -1,0 +1,37 @@
+{
+  "name": "Agent Spectral Hand of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with clearSelection visualization, blueprint_error_handler routing, and peer_dependency_detect analysis.",
+  "image": "./images/00041.png",
+  "external_url": "https://nosferatu-arena.com/agent/41",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 80
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 85
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_041",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 41
+  }
+}

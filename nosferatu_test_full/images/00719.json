@@ -1,0 +1,19 @@
+{
+  "name": "Agent Cyber Samurai Script",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Stealth operations.",
+  "image": "00719.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 91
+    }
+  ]
+}

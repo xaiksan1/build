@@ -1,0 +1,19 @@
+{
+  "name": "Agent Future Stalker Protocol",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Analysis operations.",
+  "image": "00733.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 86
+    }
+  ]
+}

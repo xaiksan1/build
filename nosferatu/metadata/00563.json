@@ -1,0 +1,37 @@
+{
+  "name": "Agent Astral Daemon of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with applyFill visualization, errorhandler routing, and api_schema_extraction analysis.",
+  "image": "./images/00563.png",
+  "external_url": "https://nosferatu-arena.com/agent/563",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 73
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_059",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 563
+  }
+}

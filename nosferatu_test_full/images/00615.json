@@ -1,0 +1,19 @@
+{
+  "name": "Agent Void Chain Circuit",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Decryption operations.",
+  "image": "00615.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 84
+    }
+  ]
+}

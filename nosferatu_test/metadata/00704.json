@@ -1,0 +1,37 @@
+{
+  "name": "Agent 5 Whys Deep Dive",
+  "description": "Repeatedly ask why to drill down to root causes - simple but powerful for understanding failures and fixing problems at their source",
+  "image": "./images/00704.png",
+  "external_url": "https://nosferatu-arena.com/agent/704",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 76
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 86
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 86
+    }
+  ],
+  "properties": {
+    "method_id": "a151328c-5d70-48bc-b27a-7aabf9b391f0",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 704
+  }
+}

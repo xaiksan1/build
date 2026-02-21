@@ -1,0 +1,37 @@
+{
+  "name": "Agent Quantum Coder Pipe",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Infiltration operations.",
+  "image": "./images/00717.png",
+  "external_url": "https://nosferatu-arena.com/agent/717",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 91
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 91
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0717",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 717
+  }
+}

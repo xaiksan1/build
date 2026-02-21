@@ -1,0 +1,37 @@
+{
+  "name": "Agent Cyber Vampire Data",
+  "description": "Manipulates the flow of information for the clan. Specialized in Defense operations.",
+  "image": "./images/00481.png",
+  "external_url": "https://nosferatu-arena.com/agent/481",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 93
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 88
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 88
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0481",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 481
+  }
+}

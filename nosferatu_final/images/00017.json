@@ -1,0 +1,19 @@
+{
+  "name": "Agent What If Scenarios",
+  "description": "Explore alternative realities to understand possibilities and implications - valuable for contingency planning and creative exploration",
+  "image": "00017.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 90
+    }
+  ]
+}

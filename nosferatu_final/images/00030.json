@@ -1,0 +1,19 @@
+{
+  "name": "Agent Identify Potential Risks",
+  "description": "Brainstorm what could go wrong across all categories - fundamental for project planning and deployment preparation",
+  "image": "00030.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 88
+    }
+  ]
+}

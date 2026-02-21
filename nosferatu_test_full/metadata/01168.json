@@ -1,0 +1,37 @@
+{
+  "name": "Agent Digital Guardian Hub",
+  "description": "Harvests energy from forgotten server farms. Specialized in Holding operations.",
+  "image": "./images/01168.png",
+  "external_url": "https://nosferatu-arena.com/agent/1168",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 92
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1168",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1168
+  }
+}

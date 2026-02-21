@@ -1,0 +1,37 @@
+{
+  "name": "Agent Prime Hacker Logic",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Defense operations.",
+  "image": "./images/00259.png",
+  "external_url": "https://nosferatu-arena.com/agent/259",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 70
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 80
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0259",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 259
+  }
+}

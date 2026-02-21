@@ -1,0 +1,37 @@
+{
+  "name": "Agent Final Scribe of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with createLineElement visualization, stream_template routing, and parallel_clone analysis.",
+  "image": "./images/00397.png",
+  "external_url": "https://nosferatu-arena.com/agent/397",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 90
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_145",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 397
+  }
+}

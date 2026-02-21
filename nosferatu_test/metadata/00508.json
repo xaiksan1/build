@@ -1,0 +1,37 @@
+{
+  "name": "Agent Trolley Problem Variations",
+  "description": "Explore ethical trade-offs through moral dilemmas - valuable for understanding values and making difficult ethical decisions",
+  "image": "./images/00508.png",
+  "external_url": "https://nosferatu-arena.com/agent/508",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "philosophical"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "philosophical"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 90
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 98
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 85
+    }
+  ],
+  "properties": {
+    "method_id": "2a0035bb-a2a1-4c53-88f0-e7a2ba416311",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 508
+  }
+}

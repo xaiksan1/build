@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neural Specter Cloud",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Forging operations.",
+  "image": "./images/01249.png",
+  "external_url": "https://nosferatu-arena.com/agent/1249",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 80
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 80
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1249",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1249
+  }
+}

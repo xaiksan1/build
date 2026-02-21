@@ -1,0 +1,37 @@
+{
+  "name": "Agent Vortex Link Stream",
+  "description": "Manipulates the flow of information for the clan. Specialized in Decryption operations.",
+  "image": "./images/01231.png",
+  "external_url": "https://nosferatu-arena.com/agent/1231",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 71
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 91
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1231",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1231
+  }
+}

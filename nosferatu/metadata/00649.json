@@ -1,0 +1,37 @@
+{
+  "name": "Agent Nano Soul of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with measureText visualization, run routing, and license_check analysis.",
+  "image": "./images/00649.png",
+  "external_url": "https://nosferatu-arena.com/agent/649",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 87
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_145",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 649
+  }
+}

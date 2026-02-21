@@ -1,0 +1,19 @@
+{
+  "name": "Agent Expert Panel Review",
+  "description": "Assemble domain experts for deep specialized analysis - ideal when technical depth and peer review quality are needed",
+  "image": "00008.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 93
+    }
+  ]
+}

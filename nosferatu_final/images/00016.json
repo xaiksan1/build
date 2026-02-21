@@ -1,0 +1,19 @@
+{
+  "name": "Agent Reverse Engineering",
+  "description": "Work backwards from desired outcome to find implementation path - powerful for goal achievement and understanding how to reach specific endpoints",
+  "image": "00016.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 84
+    }
+  ]
+}

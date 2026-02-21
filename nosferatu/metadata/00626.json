@@ -1,0 +1,37 @@
+{
+  "name": "Agent Archaic Spirit of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with groupElements visualization, after_view routing, and privacy_policy_extract analysis.",
+  "image": "./images/00626.png",
+  "external_url": "https://nosferatu-arena.com/agent/626",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 87
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 96
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_122",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 626
+  }
+}

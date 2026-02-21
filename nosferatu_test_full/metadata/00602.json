@@ -1,0 +1,37 @@
+{
+  "name": "Agent Obsidian Validator Script",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Analysis operations.",
+  "image": "./images/00602.png",
+  "external_url": "https://nosferatu-arena.com/agent/602",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 87
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 96
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0602",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 602
+  }
+}

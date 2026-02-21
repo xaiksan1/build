@@ -1,0 +1,37 @@
+{
+  "name": "Agent Quantum Vampire Wave",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Holding operations.",
+  "image": "./images/00715.png",
+  "external_url": "https://nosferatu-arena.com/agent/715",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 80
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 85
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 85
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0715",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 715
+  }
+}

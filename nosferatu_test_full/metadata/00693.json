@@ -1,0 +1,37 @@
+{
+  "name": "Agent Ancient Wraith Circuit",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Stealth operations.",
+  "image": "./images/00693.png",
+  "external_url": "https://nosferatu-arena.com/agent/693",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 70
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 90
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0693",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 693
+  }
+}

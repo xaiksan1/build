@@ -1,0 +1,37 @@
+{
+  "name": "Agent Abyssal Walker Cloud",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Decryption operations.",
+  "image": "./images/00123.png",
+  "external_url": "https://nosferatu-arena.com/agent/123",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 76
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 81
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 81
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0123",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 123
+  }
+}

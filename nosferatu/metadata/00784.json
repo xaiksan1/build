@@ -1,0 +1,37 @@
+{
+  "name": "Agent Flux Wraith of Critique and Refine",
+  "description": "Systematic review and improvement of drafts. Enhanced with flipElements visualization, FlaskCliRunner routing, and deprecation_warning_extract analysis.",
+  "image": "./images/00784.png",
+  "external_url": "https://nosferatu-arena.com/agent/784",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 81
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 96
+    }
+  ],
+  "properties": {
+    "method_id": "COR002_EXP_028",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 784
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Agent Digital Miner Hub",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Defense operations.",
+  "image": "00577.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 88
+    }
+  ]
+}

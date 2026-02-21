@@ -1,0 +1,37 @@
+{
+  "name": "Agent Obsidian Daemon Fire",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Encryption operations.",
+  "image": "./images/00041.png",
+  "external_url": "https://nosferatu-arena.com/agent/41",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 72
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "EPIC-0041",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 41
+  }
+}

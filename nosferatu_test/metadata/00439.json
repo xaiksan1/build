@@ -1,0 +1,37 @@
+{
+  "name": "Agent Red Team vs Blue Team",
+  "description": "Adversarial attack-defend analysis to find vulnerabilities - critical for security testing and building robust solutions through adversarial thinking",
+  "image": "./images/00439.png",
+  "external_url": "https://nosferatu-arena.com/agent/439",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "competitive"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "competitive"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 87
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 96
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "7ed53926-52ae-45c0-bb6f-4150ae429825",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 439
+  }
+}

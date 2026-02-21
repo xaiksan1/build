@@ -1,0 +1,19 @@
+{
+  "name": "Agent Graph of Thoughts",
+  "description": "Model reasoning as an interconnected network of ideas to reveal hidden relationships - ideal for systems thinking and discovering emergent patterns in complex multi-factor situations",
+  "image": "00002.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 97
+    }
+  ]
+}

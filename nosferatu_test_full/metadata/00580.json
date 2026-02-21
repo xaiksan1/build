@@ -1,0 +1,37 @@
+{
+  "name": "Agent Dark Reaper Bios",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Infiltration operations.",
+  "image": "./images/00580.png",
+  "external_url": "https://nosferatu-arena.com/agent/580",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 94
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 84
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 84
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0580",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 580
+  }
+}

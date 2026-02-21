@@ -1,0 +1,19 @@
+{
+  "name": "Agent Peer Review Simulation",
+  "description": "Apply rigorous academic evaluation standards - ensures quality through methodology review and critical assessment",
+  "image": "00034.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 85
+    }
+  ]
+}

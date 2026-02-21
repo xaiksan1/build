@@ -1,0 +1,37 @@
+{
+  "name": "Agent Echo Key Steel",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Defense operations.",
+  "image": "./images/01095.png",
+  "external_url": "https://nosferatu-arena.com/agent/1095",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 85
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 85
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 85
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1095",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1095
+  }
+}

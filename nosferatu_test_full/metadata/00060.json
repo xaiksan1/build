@@ -1,0 +1,37 @@
+{
+  "name": "Agent Phantom Node Steel",
+  "description": "Executes silent operations in the digital shadows. Specialized in Stealth operations.",
+  "image": "./images/00060.png",
+  "external_url": "https://nosferatu-arena.com/agent/60",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 79
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 89
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 89
+    }
+  ],
+  "properties": {
+    "method_id": "EPIC-0060",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 60
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Zero Spectre of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with flipElements visualization, connect_signal routing, and open_source_risk analysis.",
+  "image": "./images/00138.png",
+  "external_url": "https://nosferatu-arena.com/agent/138",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 80
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_138",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 138
+  }
+}

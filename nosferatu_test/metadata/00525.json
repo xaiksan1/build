@@ -1,0 +1,37 @@
+{
+  "name": "Agent Socratic Questioning",
+  "description": "Reveal hidden assumptions and guide discovery",
+  "image": "./images/00525.png",
+  "external_url": "https://nosferatu-arena.com/agent/525",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 83
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 88
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 88
+    }
+  ],
+  "properties": {
+    "method_id": "4c8e460b-8ea5-41b4-9122-53a61c392975",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 525
+  }
+}

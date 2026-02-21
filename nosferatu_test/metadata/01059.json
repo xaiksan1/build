@@ -1,0 +1,37 @@
+{
+  "name": "Agent Meta-Prompting Analysis",
+  "description": "Step back to analyze the approach structure and methodology itself - valuable for optimizing prompts and improving problem-solving strategies",
+  "image": "./images/01059.png",
+  "external_url": "https://nosferatu-arena.com/agent/1059",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "advanced"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "advanced"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 80
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 85
+    }
+  ],
+  "properties": {
+    "method_id": "b22c1a07-a9ab-452f-972d-9661cf84497e",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1059
+  }
+}

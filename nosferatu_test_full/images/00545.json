@@ -1,0 +1,19 @@
+{
+  "name": "Agent Spectral Hacker Rain",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Forging operations.",
+  "image": "00545.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 83
+    }
+  ]
+}

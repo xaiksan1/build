@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neural Hash Data",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Trading operations.",
+  "image": "./images/01077.png",
+  "external_url": "https://nosferatu-arena.com/agent/1077",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 73
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 83
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1077",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1077
+  }
+}

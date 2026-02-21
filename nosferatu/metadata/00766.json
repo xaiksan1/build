@@ -1,0 +1,37 @@
+{
+  "name": "Agent Archaic Guardian of Critique and Refine",
+  "description": "Systematic review and improvement of drafts. Enhanced with resizeElements visualization, after_app_request routing, and transitive_dependency_audit analysis.",
+  "image": "./images/00766.png",
+  "external_url": "https://nosferatu-arena.com/agent/766",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 95
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 95
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "COR002_EXP_010",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 766
+  }
+}

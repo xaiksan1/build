@@ -1,0 +1,37 @@
+{
+  "name": "Agent Prime Token Ice",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Trading operations.",
+  "image": "./images/00923.png",
+  "external_url": "https://nosferatu-arena.com/agent/923",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 94
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0923",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 923
+  }
+}

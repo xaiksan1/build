@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neon Weaver Wave",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Infiltration operations.",
+  "image": "./images/00218.png",
+  "external_url": "https://nosferatu-arena.com/agent/218",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 71
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 86
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 86
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0218",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 218
+  }
+}

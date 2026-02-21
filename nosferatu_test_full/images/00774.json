@@ -1,0 +1,19 @@
+{
+  "name": "Agent Zero Weaver Circuit",
+  "description": "Harvests energy from forgotten server farms. Specialized in Synthesis operations.",
+  "image": "00774.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 83
+    }
+  ]
+}

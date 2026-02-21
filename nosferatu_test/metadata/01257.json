@@ -1,0 +1,37 @@
+{
+  "name": "Agent validate-workflow_xml",
+  "description": "Transform and analyze validate-workflow.xml (file) - 3.3KB",
+  "image": "./images/01257.png",
+  "external_url": "https://nosferatu-arena.com/agent/1257",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "[FileAnalysis\"]\""
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "[FileAnalysis\"]\""
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 89
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 89
+    }
+  ],
+  "properties": {
+    "method_id": "6df40855-8c3b-42c6-8355-a1603d85e49b",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1257
+  }
+}

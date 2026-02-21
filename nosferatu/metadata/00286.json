@@ -1,0 +1,37 @@
+{
+  "name": "Agent Hyper Node of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with createLineElement visualization, url_for routing, and ccpa_compliance_check analysis.",
+  "image": "./images/00286.png",
+  "external_url": "https://nosferatu-arena.com/agent/286",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 92
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_034",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 286
+  }
+}

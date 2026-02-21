@@ -1,0 +1,37 @@
+{
+  "name": "Agent Flux Sentinel Wave",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Holding operations.",
+  "image": "./images/01245.png",
+  "external_url": "https://nosferatu-arena.com/agent/1245",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 80
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 80
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1245",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1245
+  }
+}

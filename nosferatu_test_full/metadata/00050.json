@@ -1,0 +1,37 @@
+{
+  "name": "Agent Future Weaver Network",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Forging operations.",
+  "image": "./images/00050.png",
+  "external_url": "https://nosferatu-arena.com/agent/50",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 92
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "EPIC-0050",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 50
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Quantum Spirit of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with exportToBlob visualization, view_decorators routing, and format_summary analysis.",
+  "image": "./images/00084.png",
+  "external_url": "https://nosferatu-arena.com/agent/84",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 94
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 99
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_084",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 84
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Techno Node Fog",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Analysis operations.",
+  "image": "./images/00690.png",
+  "external_url": "https://nosferatu-arena.com/agent/690",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 88
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 96
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0690",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 690
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Final Architect of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with distributeElements visualization, session_save routing, and gdpr_compliance_check analysis.",
+  "image": "./images/00401.png",
+  "external_url": "https://nosferatu-arena.com/agent/401",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 81
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 96
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_149",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 401
+  }
+}

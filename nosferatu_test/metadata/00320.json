@@ -1,0 +1,37 @@
+{
+  "name": "Agent index-docs_xml",
+  "description": "Transform and analyze index-docs.xml (file) - 2.3KB",
+  "image": "./images/00320.png",
+  "external_url": "https://nosferatu-arena.com/agent/320",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "[FileAnalysis\"]\""
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "[FileAnalysis\"]\""
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 86
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "eb01ed86-4e54-419f-b138-04922cf60280",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 320
+  }
+}

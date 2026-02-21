@@ -1,0 +1,37 @@
+{
+  "name": "Agent GitIngest-ingest_async",
+  "description": "Ing\u00e8re de mani\u00e8re asynchrone un d\u00e9p\u00f4t Git source et traite son contenu pour le pr\u00e9parer \u00e0 une analyse par un LLM.",
+  "image": "./images/00480.png",
+  "external_url": "https://nosferatu-arena.com/agent/480",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "[\"ingest\""
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "[\"ingest\""
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 72
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 87
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "c9869ad3-7e7e-4c0b-b26c-b9165555649e",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 480
+  }
+}

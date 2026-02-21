@@ -1,0 +1,37 @@
+{
+  "name": "Agent Omega Token Hub",
+  "description": "Harvests energy from forgotten server farms. Specialized in Analysis operations.",
+  "image": "./images/00022.png",
+  "external_url": "https://nosferatu-arena.com/agent/22",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 91
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 81
+    }
+  ],
+  "properties": {
+    "method_id": "EPIC-0022",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 22
+  }
+}

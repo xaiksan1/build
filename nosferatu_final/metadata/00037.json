@@ -1,0 +1,37 @@
+{
+  "name": "Agent Information Architecture Review",
+  "description": "Optimize organization and hierarchy for better user experience - crucial for fixing navigation and findability problems",
+  "image": "./images/00037.png",
+  "external_url": "https://nosferatu-arena.com/agent/37",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Type",
+      "value": ""
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 79
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 84
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "Information Architecture Review",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 37
+  }
+}

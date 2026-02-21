@@ -1,0 +1,37 @@
+{
+  "name": "Agent Phantom Knight Fire",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Infiltration operations.",
+  "image": "./images/00952.png",
+  "external_url": "https://nosferatu-arena.com/agent/952",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 80
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 85
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 85
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0952",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 952
+  }
+}

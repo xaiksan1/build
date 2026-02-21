@@ -1,0 +1,19 @@
+{
+  "name": "Agent Observer Effect Consideration",
+  "description": "Analyze how the act of measurement changes what's being measured - important for understanding metrics impact and self-aware systems",
+  "image": "00027.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 95
+    }
+  ]
+}

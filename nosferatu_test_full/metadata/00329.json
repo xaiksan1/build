@@ -1,0 +1,37 @@
+{
+  "name": "Agent Future Hunter Hub",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Encryption operations.",
+  "image": "./images/00329.png",
+  "external_url": "https://nosferatu-arena.com/agent/329",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 74
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 84
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 84
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0329",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 329
+  }
+}

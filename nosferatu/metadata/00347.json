@@ -1,0 +1,37 @@
+{
+  "name": "Agent Ethereal Construct of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with loadImage visualization, before_app_request routing, and branch_fetch analysis.",
+  "image": "./images/00347.png",
+  "external_url": "https://nosferatu-arena.com/agent/347",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 81
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 98
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_095",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 347
+  }
+}

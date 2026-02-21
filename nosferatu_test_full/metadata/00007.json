@@ -1,0 +1,37 @@
+{
+  "name": "Agent Iron Token Hub",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Decryption operations.",
+  "image": "./images/00007.png",
+  "external_url": "https://nosferatu-arena.com/agent/7",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 73
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 88
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 88
+    }
+  ],
+  "properties": {
+    "method_id": "LEGENDARY-0007",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 7
+  }
+}

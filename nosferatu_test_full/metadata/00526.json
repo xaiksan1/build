@@ -1,0 +1,37 @@
+{
+  "name": "Agent Void Ronin Ice",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Holding operations.",
+  "image": "./images/00526.png",
+  "external_url": "https://nosferatu-arena.com/agent/526",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 89
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 89
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 89
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0526",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 526
+  }
+}

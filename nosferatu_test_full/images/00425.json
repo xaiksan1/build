@@ -1,0 +1,19 @@
+{
+  "name": "Agent Vortex Link Logic",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Stealth operations.",
+  "image": "00425.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 89
+    }
+  ]
+}

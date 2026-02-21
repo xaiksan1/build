@@ -1,0 +1,37 @@
+{
+  "name": "Agent New Game Plus",
+  "description": "Revisit challenges with enhanced capabilities from prior experience - excellent for iterative improvement and mastery building",
+  "image": "./images/00557.png",
+  "external_url": "https://nosferatu-arena.com/agent/557",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "optimization"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "optimization"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 79
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 84
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 84
+    }
+  ],
+  "properties": {
+    "method_id": "32595091-bbda-4eec-90cf-ca1eaf8df7d1",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 557
+  }
+}

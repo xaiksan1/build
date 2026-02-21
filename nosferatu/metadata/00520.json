@@ -1,0 +1,37 @@
+{
+  "name": "Agent Prism Spirit of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with isWithinBounds visualization, before_request routing, and soc_2_compliance_check analysis.",
+  "image": "./images/00520.png",
+  "external_url": "https://nosferatu-arena.com/agent/520",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 94
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 97
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 84
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_016",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 520
+  }
+}

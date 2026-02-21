@@ -1,0 +1,37 @@
+{
+  "name": "Agent Omni Architect of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with applyColor visualization, g routing, and clone_simple analysis.",
+  "image": "./images/00096.png",
+  "external_url": "https://nosferatu-arena.com/agent/96",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 88
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_096",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 96
+  }
+}

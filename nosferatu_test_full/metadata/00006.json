@@ -1,0 +1,37 @@
+{
+  "name": "Agent Obsidian Validator Network",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Trading operations.",
+  "image": "./images/00006.png",
+  "external_url": "https://nosferatu-arena.com/agent/6",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 77
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "LEGENDARY-0006",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 6
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Obsidian Stalker Hub",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Infiltration operations.",
+  "image": "./images/00431.png",
+  "external_url": "https://nosferatu-arena.com/agent/431",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 81
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 91
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0431",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 431
+  }
+}

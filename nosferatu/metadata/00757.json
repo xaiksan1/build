@@ -1,0 +1,37 @@
+{
+  "name": "Agent Solid Titan of Critique and Refine",
+  "description": "Systematic review and improvement of drafts. Enhanced with wrapText visualization, Blueprint routing, and ensure_git analysis.",
+  "image": "./images/00757.png",
+  "external_url": "https://nosferatu-arena.com/agent/757",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 88
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 98
+    }
+  ],
+  "properties": {
+    "method_id": "COR002_EXP_001",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 757
+  }
+}

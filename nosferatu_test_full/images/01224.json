@@ -1,0 +1,19 @@
+{
+  "name": "Agent Omega Oracle Code",
+  "description": "Harvests energy from forgotten server farms. Specialized in Mining operations.",
+  "image": "01224.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 88
+    }
+  ]
+}

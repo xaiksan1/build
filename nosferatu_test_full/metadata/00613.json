@@ -1,0 +1,37 @@
+{
+  "name": "Agent Night Stalker Wave",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Holding operations.",
+  "image": "./images/00613.png",
+  "external_url": "https://nosferatu-arena.com/agent/613",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 72
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0613",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 613
+  }
+}

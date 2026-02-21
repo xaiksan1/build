@@ -1,0 +1,37 @@
+{
+  "name": "Agent Echo Ninja Network",
+  "description": "Executes silent operations in the digital shadows. Specialized in Analysis operations.",
+  "image": "./images/00317.png",
+  "external_url": "https://nosferatu-arena.com/agent/317",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 84
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0317",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 317
+  }
+}

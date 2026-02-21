@@ -1,0 +1,19 @@
+{
+  "name": "Agent Ghost Specter Hub",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Analysis operations.",
+  "image": "00475.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 83
+    }
+  ]
+}

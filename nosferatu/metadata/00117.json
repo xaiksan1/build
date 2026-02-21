@@ -1,0 +1,37 @@
+{
+  "name": "Agent Final Scribe of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with editTextElement visualization, SecureCookieSession routing, and malware_signature_check analysis.",
+  "image": "./images/00117.png",
+  "external_url": "https://nosferatu-arena.com/agent/117",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 91
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 86
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_117",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 117
+  }
+}

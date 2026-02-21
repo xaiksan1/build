@@ -1,0 +1,37 @@
+{
+  "name": "Agent Omni Titan of Critique and Refine",
+  "description": "Systematic review and improvement of drafts. Enhanced with clearSelection visualization, test_request_context routing, and api_discovery_ingest analysis.",
+  "image": "./images/00797.png",
+  "external_url": "https://nosferatu-arena.com/agent/797",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 82
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 98
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "COR002_EXP_041",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 797
+  }
+}

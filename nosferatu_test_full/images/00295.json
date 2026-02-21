@@ -1,0 +1,19 @@
+{
+  "name": "Agent Neural Lich Fog",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Holding operations.",
+  "image": "00295.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 91
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Cryptic Block Fog",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Infiltration operations.",
+  "image": "./images/00570.png",
+  "external_url": "https://nosferatu-arena.com/agent/570",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 72
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0570",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 570
+  }
+}

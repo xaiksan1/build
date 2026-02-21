@@ -1,0 +1,19 @@
+{
+  "name": "Agent Void Ninja Logic",
+  "description": "Harvests energy from forgotten server farms. Specialized in Trading operations.",
+  "image": "01042.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 84
+    }
+  ]
+}

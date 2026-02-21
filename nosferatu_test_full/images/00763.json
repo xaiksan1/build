@@ -1,0 +1,19 @@
+{
+  "name": "Agent Zero Stalker Nexus",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Encryption operations.",
+  "image": "00763.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 89
+    }
+  ]
+}

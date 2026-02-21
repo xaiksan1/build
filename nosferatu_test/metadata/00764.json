@@ -1,0 +1,37 @@
+{
+  "name": "Agent Speedrun Optimization",
+  "description": "Find the fastest most efficient path by eliminating waste - perfect when time pressure demands maximum efficiency",
+  "image": "./images/00764.png",
+  "external_url": "https://nosferatu-arena.com/agent/764",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "optimization"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "optimization"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 77
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "3baeefe4-cfec-4c16-8c73-2f8ecf89963a",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 764
+  }
+}

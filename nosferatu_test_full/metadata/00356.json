@@ -1,0 +1,37 @@
+{
+  "name": "Agent Binary Validator Protocol",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Trading operations.",
+  "image": "./images/00356.png",
+  "external_url": "https://nosferatu-arena.com/agent/356",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 92
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0356",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 356
+  }
+}

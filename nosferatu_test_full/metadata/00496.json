@@ -1,0 +1,37 @@
+{
+  "name": "Agent Void Ninja Fog",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Stealth operations.",
+  "image": "./images/00496.png",
+  "external_url": "https://nosferatu-arena.com/agent/496",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 77
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0496",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 496
+  }
+}

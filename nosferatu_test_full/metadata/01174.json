@@ -1,0 +1,37 @@
+{
+  "name": "Agent Phantom Miner Kernel",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Defense operations.",
+  "image": "./images/01174.png",
+  "external_url": "https://nosferatu-arena.com/agent/1174",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 72
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1174",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1174
+  }
+}

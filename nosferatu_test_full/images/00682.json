@@ -1,0 +1,19 @@
+{
+  "name": "Agent Abyssal Miner Stream",
+  "description": "Harvests energy from forgotten server farms. Specialized in Holding operations.",
+  "image": "00682.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 81
+    }
+  ]
+}

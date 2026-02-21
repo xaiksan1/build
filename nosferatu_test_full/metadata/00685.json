@@ -1,0 +1,37 @@
+{
+  "name": "Agent Techno Wraith Code",
+  "description": "Harvests energy from forgotten server farms. Specialized in Forging operations.",
+  "image": "./images/00685.png",
+  "external_url": "https://nosferatu-arena.com/agent/685",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 92
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0685",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 685
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Final Engine of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with getDistance visualization, blueprint_after_request routing, and compliance_check analysis.",
+  "image": "./images/00185.png",
+  "external_url": "https://nosferatu-arena.com/agent/185",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 81
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 99
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 86
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_185",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 185
+  }
+}

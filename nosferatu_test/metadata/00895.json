@@ -1,0 +1,37 @@
+{
+  "name": "Agent ChaosEngineering",
+  "description": "Injecte des d\u00e9faillances al\u00e9atoires et des conditions impr\u00e9visibles dans un syst\u00e8me pour tester sa r\u00e9silience et identifier les faiblesses cach\u00e9es avant qu'elles ne se manifestent en production.",
+  "image": "./images/00895.png",
+  "external_url": "https://nosferatu-arena.com/agent/895",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "[\"wild\""
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "[\"wild\""
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 73
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 83
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "05ea7f78-a460-454c-9551-f3b083faf6bf",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 895
+  }
+}

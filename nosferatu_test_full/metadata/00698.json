@@ -1,0 +1,37 @@
+{
+  "name": "Agent Cyber Specter Data",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Decryption operations.",
+  "image": "./images/00698.png",
+  "external_url": "https://nosferatu-arena.com/agent/698",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 78
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 83
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0698",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 698
+  }
+}

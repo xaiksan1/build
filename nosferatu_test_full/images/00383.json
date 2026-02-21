@@ -1,0 +1,19 @@
+{
+  "name": "Agent Blood Hunter Wave",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Stealth operations.",
+  "image": "00383.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 86
+    }
+  ]
+}

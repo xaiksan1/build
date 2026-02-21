@@ -1,0 +1,37 @@
+{
+  "name": "Agent Digital Specter Script",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Forging operations.",
+  "image": "./images/00903.png",
+  "external_url": "https://nosferatu-arena.com/agent/903",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 85
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 90
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0903",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 903
+  }
+}

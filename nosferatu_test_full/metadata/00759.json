@@ -1,0 +1,37 @@
+{
+  "name": "Agent Techno Miner Wave",
+  "description": "Harvests energy from forgotten server farms. Specialized in Infiltration operations.",
+  "image": "./images/00759.png",
+  "external_url": "https://nosferatu-arena.com/agent/759",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 92
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0759",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 759
+  }
+}

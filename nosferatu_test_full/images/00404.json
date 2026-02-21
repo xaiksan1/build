@@ -1,0 +1,19 @@
+{
+  "name": "Agent Flux Block Pipe",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Defense operations.",
+  "image": "00404.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 83
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Shadow Lich Socket",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Defense operations.",
+  "image": "./images/00667.png",
+  "external_url": "https://nosferatu-arena.com/agent/667",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 77
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 87
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0667",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 667
+  }
+}

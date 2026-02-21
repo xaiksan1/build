@@ -1,0 +1,37 @@
+{
+  "name": "Agent Flux Wraith Storm",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Holding operations.",
+  "image": "./images/01037.png",
+  "external_url": "https://nosferatu-arena.com/agent/1037",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 78
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 83
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1037",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1037
+  }
+}

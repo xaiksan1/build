@@ -1,0 +1,19 @@
+{
+  "name": "Agent Information Architecture Review",
+  "description": "Optimize organization and hierarchy for better user experience - crucial for fixing navigation and findability problems",
+  "image": "00037.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 94
+    }
+  ]
+}

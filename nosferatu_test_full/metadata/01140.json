@@ -1,0 +1,37 @@
+{
+  "name": "Agent Ghost Hunter Kernel",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Analysis operations.",
+  "image": "./images/01140.png",
+  "external_url": "https://nosferatu-arena.com/agent/1140",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 71
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 97
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 81
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1140",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1140
+  }
+}

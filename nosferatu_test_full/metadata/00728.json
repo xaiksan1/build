@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neon Wraith Rain",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Synthesis operations.",
+  "image": "./images/00728.png",
+  "external_url": "https://nosferatu-arena.com/agent/728",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 77
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0728",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 728
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neon Wraith Wave",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Holding operations.",
+  "image": "./images/00517.png",
+  "external_url": "https://nosferatu-arena.com/agent/517",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 71
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 91
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0517",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 517
+  }
+}

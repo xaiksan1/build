@@ -1,0 +1,19 @@
+{
+  "name": "Agent Expand or Contract for Audience",
+  "description": "Dynamically adjust detail level and technical depth for target audience - essential when content needs to match specific reader capabilities",
+  "image": "00010.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 90
+    }
+  ]
+}

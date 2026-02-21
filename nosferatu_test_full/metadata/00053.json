@@ -1,0 +1,37 @@
+{
+  "name": "Agent Flux Reaper Pipe",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Holding operations.",
+  "image": "./images/00053.png",
+  "external_url": "https://nosferatu-arena.com/agent/53",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 70
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 90
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "EPIC-0053",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 53
+  }
+}

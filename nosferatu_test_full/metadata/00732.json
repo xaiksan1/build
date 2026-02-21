@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neon Key Data",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Trading operations.",
+  "image": "./images/00732.png",
+  "external_url": "https://nosferatu-arena.com/agent/732",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 81
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 86
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 86
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0732",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 732
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Omega Ninja Core",
+  "description": "Executes silent operations in the digital shadows. Specialized in Stealth operations.",
+  "image": "./images/00136.png",
+  "external_url": "https://nosferatu-arena.com/agent/136",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 85
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 80
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0136",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 136
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Phantom Oracle Nexus",
+  "description": "Executes silent operations in the digital shadows. Specialized in Encryption operations.",
+  "image": "./images/00410.png",
+  "external_url": "https://nosferatu-arena.com/agent/410",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 83
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0410",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 410
+  }
+}

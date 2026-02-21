@@ -1,0 +1,37 @@
+{
+  "name": "Agent Observer Effect Consideration",
+  "description": "Analyze how the act of measurement changes what's being measured - important for understanding metrics impact and self-aware systems",
+  "image": "./images/01029.png",
+  "external_url": "https://nosferatu-arena.com/agent/1029",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "quantum"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "quantum"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 94
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 84
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 99
+    }
+  ],
+  "properties": {
+    "method_id": "b7e1d60c-a3d0-4063-90c8-2f952b3ae3e5",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1029
+  }
+}

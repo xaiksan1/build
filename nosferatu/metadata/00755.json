@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neural Spectre of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with applyRotation visualization, make_response routing, and multi_tag_parse analysis.",
+  "image": "./images/00755.png",
+  "external_url": "https://nosferatu-arena.com/agent/755",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 74
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 89
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_251",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 755
+  }
+}

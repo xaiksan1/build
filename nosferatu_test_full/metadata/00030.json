@@ -1,0 +1,37 @@
+{
+  "name": "Agent Obsidian Ninja Mist",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Infiltration operations.",
+  "image": "./images/00030.png",
+  "external_url": "https://nosferatu-arena.com/agent/30",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 85
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 80
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "EPIC-0030",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 30
+  }
+}

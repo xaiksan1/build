@@ -1,0 +1,37 @@
+{
+  "name": "Agent Future Ronin Circuit",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Synthesis operations.",
+  "image": "./images/00932.png",
+  "external_url": "https://nosferatu-arena.com/agent/932",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 87
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 87
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0932",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 932
+  }
+}

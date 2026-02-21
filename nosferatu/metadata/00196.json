@@ -1,0 +1,37 @@
+{
+  "name": "Agent Hyper Titan of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with getDistance visualization, MethodView routing, and gitignore_aware_ingest analysis.",
+  "image": "./images/00196.png",
+  "external_url": "https://nosferatu-arena.com/agent/196",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 75
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 97
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 85
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_196",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 196
+  }
+}

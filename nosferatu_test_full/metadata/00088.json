@@ -1,0 +1,37 @@
+{
+  "name": "Agent Quantum Key Kernel",
+  "description": "Harvests energy from forgotten server farms. Specialized in Decryption operations.",
+  "image": "./images/00088.png",
+  "external_url": "https://nosferatu-arena.com/agent/88",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 83
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 88
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 88
+    }
+  ],
+  "properties": {
+    "method_id": "EPIC-0088",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 88
+  }
+}

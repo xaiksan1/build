@@ -1,0 +1,37 @@
+{
+  "name": "Agent Void Knight Network",
+  "description": "Executes silent operations in the digital shadows. Specialized in Defense operations.",
+  "image": "./images/00976.png",
+  "external_url": "https://nosferatu-arena.com/agent/976",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 91
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 86
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 86
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0976",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 976
+  }
+}

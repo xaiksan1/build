@@ -1,0 +1,37 @@
+{
+  "name": "Agent Plasma Soul of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with getDistance visualization, request_finished routing, and ignore_pattern_load analysis.",
+  "image": "./images/00454.png",
+  "external_url": "https://nosferatu-arena.com/agent/454",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 90
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 96
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_202",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 454
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Spectral Matrix of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with isPointInRectangle visualization, View routing, and clone_shallow analysis.",
+  "image": "./images/00089.png",
+  "external_url": "https://nosferatu-arena.com/agent/89",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 81
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_089",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 89
+  }
+}

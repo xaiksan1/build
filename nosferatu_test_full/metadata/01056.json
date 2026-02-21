@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neon Knight Mist",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Synthesis operations.",
+  "image": "./images/01056.png",
+  "external_url": "https://nosferatu-arena.com/agent/1056",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 92
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1056",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1056
+  }
+}

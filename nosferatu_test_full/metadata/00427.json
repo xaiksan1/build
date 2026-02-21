@@ -1,0 +1,37 @@
+{
+  "name": "Agent Crimson Slayer Nexus",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Decryption operations.",
+  "image": "./images/00427.png",
+  "external_url": "https://nosferatu-arena.com/agent/427",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 92
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0427",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 427
+  }
+}

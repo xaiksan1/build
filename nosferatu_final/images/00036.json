@@ -1,0 +1,19 @@
+{
+  "name": "Agent Dependency Mapping",
+  "description": "Visualize interconnections to understand requirements and impacts - essential for complex systems and integration planning",
+  "image": "00036.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 90
+    }
+  ]
+}

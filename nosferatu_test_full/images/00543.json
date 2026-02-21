@@ -1,0 +1,19 @@
+{
+  "name": "Agent Crimson Walker Socket",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Synthesis operations.",
+  "image": "00543.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 84
+    }
+  ]
+}

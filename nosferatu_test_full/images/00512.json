@@ -1,0 +1,19 @@
+{
+  "name": "Agent Cyber Samurai Pipe",
+  "description": "Harvests energy from forgotten server farms. Specialized in Analysis operations.",
+  "image": "00512.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 86
+    }
+  ]
+}

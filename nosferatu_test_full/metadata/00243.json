@@ -1,0 +1,37 @@
+{
+  "name": "Agent Quantum Guardian Fog",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Stealth operations.",
+  "image": "./images/00243.png",
+  "external_url": "https://nosferatu-arena.com/agent/243",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 86
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 86
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 86
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0243",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 243
+  }
+}

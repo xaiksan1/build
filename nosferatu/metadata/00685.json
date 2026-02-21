@@ -1,0 +1,37 @@
+{
+  "name": "Agent Final Construct of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with editTextElement visualization, from_object routing, and multi_branch_clone analysis.",
+  "image": "./images/00685.png",
+  "external_url": "https://nosferatu-arena.com/agent/685",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 77
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 99
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_181",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 685
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Vortex Slayer Script",
+  "description": "Executes silent operations in the digital shadows. Specialized in Synthesis operations.",
+  "image": "./images/00320.png",
+  "external_url": "https://nosferatu-arena.com/agent/320",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 78
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0320",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 320
+  }
+}

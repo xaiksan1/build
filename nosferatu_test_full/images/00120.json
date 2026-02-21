@@ -1,0 +1,19 @@
+{
+  "name": "Agent Abyssal Token Drive",
+  "description": "Harvests energy from forgotten server farms. Specialized in Stealth operations.",
+  "image": "00120.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 81
+    }
+  ]
+}

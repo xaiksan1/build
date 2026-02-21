@@ -1,0 +1,37 @@
+{
+  "name": "Agent Zero Key Logic",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Analysis operations.",
+  "image": "./images/01111.png",
+  "external_url": "https://nosferatu-arena.com/agent/1111",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 74
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 99
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1111",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1111
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Crimson Guardian Network",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Forging operations.",
+  "image": "./images/00868.png",
+  "external_url": "https://nosferatu-arena.com/agent/868",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 73
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0868",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 868
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Flux Phantom of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with generateId visualization, SecureCookieSession routing, and secrets_detection analysis.",
+  "image": "./images/00394.png",
+  "external_url": "https://nosferatu-arena.com/agent/394",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 74
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_142",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 394
+  }
+}

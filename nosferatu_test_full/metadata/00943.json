@@ -1,0 +1,37 @@
+{
+  "name": "Agent Dark Validator System",
+  "description": "Executes silent operations in the digital shadows. Specialized in Defense operations.",
+  "image": "./images/00943.png",
+  "external_url": "https://nosferatu-arena.com/agent/943",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 90
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 90
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 95
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0943",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 943
+  }
+}

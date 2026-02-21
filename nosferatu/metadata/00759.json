@@ -1,0 +1,37 @@
+{
+  "name": "Agent Echo Phantom of Critique and Refine",
+  "description": "Systematic review and improvement of drafts. Enhanced with resizeElements visualization, make_response routing, and repo_validation analysis.",
+  "image": "./images/00759.png",
+  "external_url": "https://nosferatu-arena.com/agent/759",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 80
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 97
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 95
+    }
+  ],
+  "properties": {
+    "method_id": "COR002_EXP_003",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 759
+  }
+}

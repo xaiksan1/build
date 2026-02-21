@@ -1,0 +1,37 @@
+{
+  "name": "Agent Zero Weaver Circuit",
+  "description": "Harvests energy from forgotten server farms. Specialized in Synthesis operations.",
+  "image": "./images/00774.png",
+  "external_url": "https://nosferatu-arena.com/agent/774",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 88
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 83
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 83
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0774",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 774
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Kinetic Weaver of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with applyShadow visualization, before_request routing, and ingest_patterns analysis.",
+  "image": "./images/00011.png",
+  "external_url": "https://nosferatu-arena.com/agent/11",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 91
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 98
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_011",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 11
+  }
+}

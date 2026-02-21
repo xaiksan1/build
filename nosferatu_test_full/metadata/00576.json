@@ -1,0 +1,37 @@
+{
+  "name": "Agent Zero Sentinel Mist",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Mining operations.",
+  "image": "./images/00576.png",
+  "external_url": "https://nosferatu-arena.com/agent/576",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Mining"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Mining"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 92
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0576",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 576
+  }
+}

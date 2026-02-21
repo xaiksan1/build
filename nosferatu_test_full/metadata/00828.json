@@ -1,0 +1,37 @@
+{
+  "name": "Agent Shadow Ninja Network",
+  "description": "Manipulates the flow of information for the clan. Specialized in Synthesis operations.",
+  "image": "./images/00828.png",
+  "external_url": "https://nosferatu-arena.com/agent/828",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 72
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 87
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0828",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 828
+  }
+}

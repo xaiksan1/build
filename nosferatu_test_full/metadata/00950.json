@@ -1,0 +1,37 @@
+{
+  "name": "Agent Shadow Oracle Logic",
+  "description": "Executes silent operations in the digital shadows. Specialized in Defense operations.",
+  "image": "./images/00950.png",
+  "external_url": "https://nosferatu-arena.com/agent/950",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 90
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 85
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 85
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0950",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 950
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Solar Nexus of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with loadFromJSON visualization, Flask routing, and auth_aware_ingest analysis.",
+  "image": "./images/00621.png",
+  "external_url": "https://nosferatu-arena.com/agent/621",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 92
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_117",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 621
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Lessons Learned Extraction",
+  "description": "Systematically identify key takeaways and actionable improvements - essential for knowledge transfer and continuous improvement",
+  "image": "./images/01135.png",
+  "external_url": "https://nosferatu-arena.com/agent/1135",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "retrospective"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "retrospective"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 71
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 91
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "50dace46-c034-4a7b-a934-229af96f9fc3",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1135
+  }
+}

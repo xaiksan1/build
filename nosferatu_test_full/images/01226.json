@@ -1,0 +1,19 @@
+{
+  "name": "Agent Crimson Reaper Shell",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Encryption operations.",
+  "image": "01226.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 81
+    }
+  ]
+}

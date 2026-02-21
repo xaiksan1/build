@@ -1,0 +1,19 @@
+{
+  "name": "Agent Blood Daemon Bios",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Infiltration operations.",
+  "image": "00299.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 80
+    }
+  ]
+}

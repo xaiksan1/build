@@ -1,0 +1,37 @@
+{
+  "name": "Agent Hollow Samurai Storm",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Holding operations.",
+  "image": "./images/01060.png",
+  "external_url": "https://nosferatu-arena.com/agent/1060",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 85
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 90
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1060",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1060
+  }
+}

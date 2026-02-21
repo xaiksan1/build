@@ -1,0 +1,37 @@
+{
+  "name": "Agent Hyper Wraith of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with embedImage visualization, got_request_exception routing, and node_version_extract analysis.",
+  "image": "./images/00333.png",
+  "external_url": "https://nosferatu-arena.com/agent/333",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 84
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 98
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 84
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_081",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 333
+  }
+}

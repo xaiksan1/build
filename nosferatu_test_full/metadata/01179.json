@@ -1,0 +1,37 @@
+{
+  "name": "Agent Digital Vampire Flow",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Defense operations.",
+  "image": "./images/01179.png",
+  "external_url": "https://nosferatu-arena.com/agent/1179",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 72
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1179",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1179
+  }
+}

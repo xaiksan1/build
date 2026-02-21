@@ -1,0 +1,37 @@
+{
+  "name": "Agent Void Hunter of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with createDiamondElement visualization, blueprint_before_request routing, and secret_scanning analysis.",
+  "image": "./images/00564.png",
+  "external_url": "https://nosferatu-arena.com/agent/564",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 74
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 95
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_060",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 564
+  }
+}

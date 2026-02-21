@@ -1,0 +1,37 @@
+{
+  "name": "Agent GitIngestRepoDigest",
+  "description": "Transforme un repo GitHub en digest structur\u00e9 (summary, tree, content) pour LLM",
+  "image": "./images/00630.png",
+  "external_url": "https://nosferatu-arena.com/agent/630",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "[\"ingest\""
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "[\"ingest\""
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 90
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 90
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "859a46d9-033a-4b6c-9018-efdde5dec878",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 630
+  }
+}

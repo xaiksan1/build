@@ -1,0 +1,37 @@
+{
+  "name": "Agent adv-elicit_xml",
+  "description": "Transform and analyze adv-elicit.xml (file) - 5.7KB",
+  "image": "./images/00683.png",
+  "external_url": "https://nosferatu-arena.com/agent/683",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "[FileAnalysis\"]\""
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "[FileAnalysis\"]\""
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 93
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 97
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 88
+    }
+  ],
+  "properties": {
+    "method_id": "d8c0b55d-5ff2-4052-ba77-6eee64900b0d",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 683
+  }
+}

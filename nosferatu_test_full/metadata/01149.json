@@ -1,0 +1,37 @@
+{
+  "name": "Agent Cryptic Link Flow",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Forging operations.",
+  "image": "./images/01149.png",
+  "external_url": "https://nosferatu-arena.com/agent/1149",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 94
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1149",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1149
+  }
+}

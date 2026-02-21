@@ -1,0 +1,37 @@
+{
+  "name": "Agent Hyper Mind of Critique and Refine",
+  "description": "Systematic review and improvement of drafts. Enhanced with createTextElement visualization, before_request routing, and java_version_extract analysis.",
+  "image": "./images/00821.png",
+  "external_url": "https://nosferatu-arena.com/agent/821",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 89
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 99
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 99
+    }
+  ],
+  "properties": {
+    "method_id": "COR002_EXP_065",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 821
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Prime Phantom of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with applyShadow visualization, get_template_attribute routing, and dead_code_detection analysis.",
+  "image": "./images/00651.png",
+  "external_url": "https://nosferatu-arena.com/agent/651",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 76
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 96
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 81
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_147",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 651
+  }
+}

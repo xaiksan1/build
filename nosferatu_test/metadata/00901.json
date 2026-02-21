@@ -1,0 +1,37 @@
+{
+  "name": "Agent Thread of Thought",
+  "description": "Maintain coherent reasoning across long contexts by weaving a continuous narrative thread - essential for RAG systems and maintaining consistency in lengthy analyses",
+  "image": "./images/00901.png",
+  "external_url": "https://nosferatu-arena.com/agent/901",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "advanced"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "advanced"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 80
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 90
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "c849d009-2d72-4d5b-a4cd-30c1a4b6e737",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 901
+  }
+}

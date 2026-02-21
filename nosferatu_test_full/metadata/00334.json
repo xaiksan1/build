@@ -1,0 +1,37 @@
+{
+  "name": "Agent Phantom Node Fog",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Stealth operations.",
+  "image": "./images/00334.png",
+  "external_url": "https://nosferatu-arena.com/agent/334",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 88
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 88
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 88
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0334",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 334
+  }
+}

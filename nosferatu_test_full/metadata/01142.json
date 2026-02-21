@@ -1,0 +1,37 @@
+{
+  "name": "Agent Omega Oracle Grid",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Decryption operations.",
+  "image": "./images/01142.png",
+  "external_url": "https://nosferatu-arena.com/agent/1142",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 92
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1142",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1142
+  }
+}

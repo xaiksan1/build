@@ -1,0 +1,19 @@
+{
+  "name": "Agent Cryptic Guardian Mist",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Synthesis operations.",
+  "image": "00989.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 91
+    }
+  ]
+}

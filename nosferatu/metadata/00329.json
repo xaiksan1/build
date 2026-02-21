@@ -1,0 +1,37 @@
+{
+  "name": "Agent Giga Scribe of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with measureText visualization, blueprint_after_request routing, and ccpa_compliance_check analysis.",
+  "image": "./images/00329.png",
+  "external_url": "https://nosferatu-arena.com/agent/329",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 84
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 99
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 99
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_077",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 329
+  }
+}

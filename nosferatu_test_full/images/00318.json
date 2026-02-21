@@ -1,0 +1,19 @@
+{
+  "name": "Agent Vortex Token Kernel",
+  "description": "Harvests energy from forgotten server farms. Specialized in Forging operations.",
+  "image": "00318.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 87
+    }
+  ]
+}

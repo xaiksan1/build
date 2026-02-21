@@ -1,0 +1,37 @@
+{
+  "name": "Agent Flux Hunter System",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Trading operations.",
+  "image": "./images/00394.png",
+  "external_url": "https://nosferatu-arena.com/agent/394",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 88
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 88
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 98
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0394",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 394
+  }
+}

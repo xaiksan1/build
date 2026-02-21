@@ -1,0 +1,37 @@
+{
+  "name": "Agent Alpha Chain Circuit",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Defense operations.",
+  "image": "./images/00944.png",
+  "external_url": "https://nosferatu-arena.com/agent/944",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Defense"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 73
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0944",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 944
+  }
+}

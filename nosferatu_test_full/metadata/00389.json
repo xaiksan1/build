@@ -1,0 +1,37 @@
+{
+  "name": "Agent Gothic Mage Wave",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Analysis operations.",
+  "image": "./images/00389.png",
+  "external_url": "https://nosferatu-arena.com/agent/389",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Analysis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 83
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 96
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0389",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 389
+  }
+}

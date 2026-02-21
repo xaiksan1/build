@@ -1,0 +1,37 @@
+{
+  "name": "Agent Digital Slayer Socket",
+  "description": "Consumes corrupted data to fuel its dark power. Specialized in Holding operations.",
+  "image": "./images/00860.png",
+  "external_url": "https://nosferatu-arena.com/agent/860",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 79
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 89
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 89
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0860",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 860
+  }
+}

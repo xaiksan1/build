@@ -1,0 +1,37 @@
+{
+  "name": "Agent Binary Hacker Hub",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Trading operations.",
+  "image": "./images/00655.png",
+  "external_url": "https://nosferatu-arena.com/agent/655",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 70
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 80
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0655",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 655
+  }
+}

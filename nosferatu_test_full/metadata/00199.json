@@ -1,0 +1,37 @@
+{
+  "name": "Agent Void Asset Bios",
+  "description": "Harvests energy from forgotten server farms. Specialized in Decryption operations.",
+  "image": "./images/00199.png",
+  "external_url": "https://nosferatu-arena.com/agent/199",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 70
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 80
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0199",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 199
+  }
+}

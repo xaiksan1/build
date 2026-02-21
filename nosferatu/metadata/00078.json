@@ -1,0 +1,37 @@
+{
+  "name": "Agent One Nexus of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with exportToPNG visualization, render_template_string routing, and dead_code_detection analysis.",
+  "image": "./images/00078.png",
+  "external_url": "https://nosferatu-arena.com/agent/78",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 71
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 86
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_078",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 78
+  }
+}

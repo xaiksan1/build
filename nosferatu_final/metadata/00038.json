@@ -1,0 +1,37 @@
+{
+  "name": "Agent Skeleton of Thought",
+  "description": "Create structure first then expand branches in parallel - efficient for generating long content quickly with good organization",
+  "image": "./images/00038.png",
+  "external_url": "https://nosferatu-arena.com/agent/38",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Type",
+      "value": ""
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 89
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 90
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "Skeleton of Thought",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 38
+  }
+}

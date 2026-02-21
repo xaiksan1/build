@@ -1,0 +1,19 @@
+{
+  "name": "Agent Zero Hacker Logic",
+  "description": "Manipulates the flow of information for the clan. Specialized in Synthesis operations.",
+  "image": "00744.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 87
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Alpha Sentinel Wave",
+  "description": "Executes silent operations in the digital shadows. Specialized in Holding operations.",
+  "image": "./images/00997.png",
+  "external_url": "https://nosferatu-arena.com/agent/997",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Holding"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 73
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0997",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 997
+  }
+}

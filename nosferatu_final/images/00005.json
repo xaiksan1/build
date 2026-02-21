@@ -1,0 +1,19 @@
+{
+  "name": "Agent Meta-Prompting Analysis",
+  "description": "Step back to analyze the approach structure and methodology itself - valuable for optimizing prompts and improving problem-solving strategies",
+  "image": "00005.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 80
+    }
+  ]
+}

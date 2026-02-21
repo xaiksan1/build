@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neural Node of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with dragElements visualization, send_file routing, and branch_specific_ingest analysis.",
+  "image": "./images/00676.png",
+  "external_url": "https://nosferatu-arena.com/agent/676",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 87
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 97
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_172",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 676
+  }
+}

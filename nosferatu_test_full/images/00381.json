@@ -1,0 +1,19 @@
+{
+  "name": "Agent Prime Mage Nexus",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Encryption operations.",
+  "image": "00381.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 81
+    }
+  ]
+}

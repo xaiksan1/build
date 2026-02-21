@@ -1,0 +1,37 @@
+{
+  "name": "Agent Flux Chain Fog",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Synthesis operations.",
+  "image": "./images/00607.png",
+  "external_url": "https://nosferatu-arena.com/agent/607",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 72
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 87
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0607",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 607
+  }
+}

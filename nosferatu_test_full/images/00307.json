@@ -1,0 +1,19 @@
+{
+  "name": "Agent Quantum Ninja System",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Holding operations.",
+  "image": "00307.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 92
+    }
+  ]
+}

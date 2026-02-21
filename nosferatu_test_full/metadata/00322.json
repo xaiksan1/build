@@ -1,0 +1,37 @@
+{
+  "name": "Agent Techno Stalker Protocol",
+  "description": "Harvests energy from forgotten server farms. Specialized in Mining operations.",
+  "image": "./images/00322.png",
+  "external_url": "https://nosferatu-arena.com/agent/322",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Mining"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Mining"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 87
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0322",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 322
+  }
+}

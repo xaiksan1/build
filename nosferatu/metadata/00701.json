@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neo Blade of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with applyOpacity visualization, app_context routing, and commit_history_ingest analysis.",
+  "image": "./images/00701.png",
+  "external_url": "https://nosferatu-arena.com/agent/701",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 93
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_197",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 701
+  }
+}

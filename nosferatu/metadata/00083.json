@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neural Hunter of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with renderScene visualization, after_request routing, and secret_scanning analysis.",
+  "image": "./images/00083.png",
+  "external_url": "https://nosferatu-arena.com/agent/83",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 82
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 95
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_083",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 83
+  }
+}

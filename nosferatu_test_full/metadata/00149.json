@@ -1,0 +1,37 @@
+{
+  "name": "Agent Phantom Hunter Script",
+  "description": "Executes silent operations in the digital shadows. Specialized in Synthesis operations.",
+  "image": "./images/00149.png",
+  "external_url": "https://nosferatu-arena.com/agent/149",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Synthesis"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 87
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 87
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0149",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 149
+  }
+}

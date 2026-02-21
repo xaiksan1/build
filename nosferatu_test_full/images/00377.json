@@ -1,0 +1,19 @@
+{
+  "name": "Agent Ancient Token Socket",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Analysis operations.",
+  "image": "00377.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 85
+    }
+  ]
+}

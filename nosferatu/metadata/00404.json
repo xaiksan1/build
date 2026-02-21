@@ -1,0 +1,37 @@
+{
+  "name": "Agent Final Hand of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with loadImage visualization, send_file routing, and commit_history_ingest analysis.",
+  "image": "./images/00404.png",
+  "external_url": "https://nosferatu-arena.com/agent/404",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 90
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 99
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_152",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 404
+  }
+}

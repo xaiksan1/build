@@ -1,0 +1,37 @@
+{
+  "name": "Agent Crimson Lich Hub",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Forging operations.",
+  "image": "./images/00271.png",
+  "external_url": "https://nosferatu-arena.com/agent/271",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 86
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 81
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 81
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0271",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 271
+  }
+}

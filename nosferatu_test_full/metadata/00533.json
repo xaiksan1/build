@@ -1,0 +1,37 @@
+{
+  "name": "Agent Techno Miner Storm",
+  "description": "Executes silent operations in the digital shadows. Specialized in Assault operations.",
+  "image": "./images/00533.png",
+  "external_url": "https://nosferatu-arena.com/agent/533",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 86
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 91
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0533",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 533
+  }
+}

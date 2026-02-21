@@ -1,0 +1,37 @@
+{
+  "name": "Agent Prime Knight Fog",
+  "description": "Weaves complex algorithms to entrap malicious AI. Specialized in Stealth operations.",
+  "image": "./images/00298.png",
+  "external_url": "https://nosferatu-arena.com/agent/298",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 87
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 82
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 82
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0298",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 298
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Blood Daemon Bios",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Infiltration operations.",
+  "image": "./images/00299.png",
+  "external_url": "https://nosferatu-arena.com/agent/299",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 70
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 80
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0299",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 299
+  }
+}

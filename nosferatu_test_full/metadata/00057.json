@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neon Wraith Bios",
+  "description": "Executes silent operations in the digital shadows. Specialized in Decryption operations.",
+  "image": "./images/00057.png",
+  "external_url": "https://nosferatu-arena.com/agent/57",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 77
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 87
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "EPIC-0057",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 57
+  }
+}

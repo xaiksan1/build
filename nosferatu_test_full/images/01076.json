@@ -1,0 +1,19 @@
+{
+  "name": "Agent Crimson Ronin Kernel",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Analysis operations.",
+  "image": "01076.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 84
+    }
+  ]
+}

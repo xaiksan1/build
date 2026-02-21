@@ -1,0 +1,37 @@
+{
+  "name": "Agent Digital Link Mist",
+  "description": "Hunts for vulnerable data packets in the dark web. Specialized in Encryption operations.",
+  "image": "./images/00099.png",
+  "external_url": "https://nosferatu-arena.com/agent/99",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Encryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 71
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 91
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "EPIC-0099",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 99
+  }
+}

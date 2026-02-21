@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neural Sentinel Fog",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Infiltration operations.",
+  "image": "./images/00845.png",
+  "external_url": "https://nosferatu-arena.com/agent/845",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 87
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 87
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0845",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 845
+  }
+}

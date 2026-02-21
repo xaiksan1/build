@@ -1,0 +1,37 @@
+{
+  "name": "Agent Shadow Walker Data",
+  "description": "Harvests energy from forgotten server farms. Specialized in Forging operations.",
+  "image": "./images/00729.png",
+  "external_url": "https://nosferatu-arena.com/agent/729",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 80
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 85
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 85
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0729",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 729
+  }
+}

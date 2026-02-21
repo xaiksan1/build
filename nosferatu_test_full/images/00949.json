@@ -1,0 +1,19 @@
+{
+  "name": "Agent Future Hash Drive",
+  "description": "Executes silent operations in the digital shadows. Specialized in Assault operations.",
+  "image": "00949.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 92
+    }
+  ]
+}

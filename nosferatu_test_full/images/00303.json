@@ -1,0 +1,19 @@
+{
+  "name": "Agent Binary Drifter Drive",
+  "description": "Manipulates the flow of information for the clan. Specialized in Decryption operations.",
+  "image": "00303.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 90
+    }
+  ]
+}

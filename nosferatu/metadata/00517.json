@@ -1,0 +1,37 @@
+{
+  "name": "Agent Solid Shield of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with saveToJSON visualization, current_app routing, and complexity_analysis analysis.",
+  "image": "./images/00517.png",
+  "external_url": "https://nosferatu-arena.com/agent/517",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 77
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 95
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_013",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 517
+  }
+}

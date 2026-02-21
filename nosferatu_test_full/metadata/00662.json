@@ -1,0 +1,37 @@
+{
+  "name": "Agent Quantum Chain Matrix",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Trading operations.",
+  "image": "./images/00662.png",
+  "external_url": "https://nosferatu-arena.com/agent/662",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 79
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0662",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 662
+  }
+}

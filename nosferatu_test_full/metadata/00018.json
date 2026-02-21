@@ -1,0 +1,37 @@
+{
+  "name": "Agent Obsidian Oracle Bios",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Stealth operations.",
+  "image": "./images/00018.png",
+  "external_url": "https://nosferatu-arena.com/agent/18",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 81
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 81
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 81
+    }
+  ],
+  "properties": {
+    "method_id": "LEGENDARY-0018",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 18
+  }
+}

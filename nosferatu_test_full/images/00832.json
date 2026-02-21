@@ -1,0 +1,19 @@
+{
+  "name": "Agent Phantom Reaper System",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Encryption operations.",
+  "image": "00832.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 95
+    }
+  ]
+}

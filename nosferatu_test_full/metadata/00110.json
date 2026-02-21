@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neural Miner Fog",
+  "description": "Exists between the lines of code, unseen and unknown. Specialized in Decryption operations.",
+  "image": "./images/00110.png",
+  "external_url": "https://nosferatu-arena.com/agent/110",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 85
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 85
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 85
+    }
+  ],
+  "properties": {
+    "method_id": "EPIC-0110",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 110
+  }
+}

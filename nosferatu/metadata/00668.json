@@ -1,0 +1,37 @@
+{
+  "name": "Agent Nano Wraith of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with createShape visualization, from_object routing, and architecture_map_ingest analysis.",
+  "image": "./images/00668.png",
+  "external_url": "https://nosferatu-arena.com/agent/668",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 88
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 98
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 98
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_164",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 668
+  }
+}

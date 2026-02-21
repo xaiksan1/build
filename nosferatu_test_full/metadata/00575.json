@@ -1,0 +1,37 @@
+{
+  "name": "Agent Zero Wraith Storm",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Forging operations.",
+  "image": "./images/00575.png",
+  "external_url": "https://nosferatu-arena.com/agent/575",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 85
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 80
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 80
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0575",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 575
+  }
+}

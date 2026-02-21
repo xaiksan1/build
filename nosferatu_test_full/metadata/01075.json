@@ -1,0 +1,37 @@
+{
+  "name": "Agent Hollow Stalker Network",
+  "description": "Manipulates the flow of information for the clan. Specialized in Assault operations.",
+  "image": "./images/01075.png",
+  "external_url": "https://nosferatu-arena.com/agent/1075",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Assault"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 88
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 88
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 88
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1075",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1075
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Agent Omega Hacker Cloud",
+  "description": "Executes silent operations in the digital shadows. Specialized in Forging operations.",
+  "image": "./images/00226.png",
+  "external_url": "https://nosferatu-arena.com/agent/226",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Forging"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 85
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 90
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "RARE-0226",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 226
+  }
+}

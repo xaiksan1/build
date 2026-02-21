@@ -1,0 +1,37 @@
+{
+  "name": "Agent Nano Node of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with groupElements visualization, FlaskClient routing, and metrics_collection_detect analysis.",
+  "image": "./images/00051.png",
+  "external_url": "https://nosferatu-arena.com/agent/51",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 79
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 99
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 84
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_051",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 51
+  }
+}

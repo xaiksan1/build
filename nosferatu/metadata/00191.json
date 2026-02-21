@@ -1,0 +1,37 @@
+{
+  "name": "Agent Spectral Daemon of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with applyColor visualization, dispatch_request routing, and auth_aware_ingest analysis.",
+  "image": "./images/00191.png",
+  "external_url": "https://nosferatu-arena.com/agent/191",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 91
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 97
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 81
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_191",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 191
+  }
+}

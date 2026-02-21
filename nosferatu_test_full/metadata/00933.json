@@ -1,0 +1,37 @@
+{
+  "name": "Agent Zero Validator Storm",
+  "description": "Executes silent operations in the digital shadows. Specialized in Trading operations.",
+  "image": "./images/00933.png",
+  "external_url": "https://nosferatu-arena.com/agent/933",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 92
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 92
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0933",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 933
+  }
+}

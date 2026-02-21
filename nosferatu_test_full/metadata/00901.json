@@ -1,0 +1,37 @@
+{
+  "name": "Agent Crimson Token System",
+  "description": "Harvests energy from forgotten server farms. Specialized in Infiltration operations.",
+  "image": "./images/00901.png",
+  "external_url": "https://nosferatu-arena.com/agent/901",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Infiltration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 90
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 80
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 90
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0901",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 901
+  }
+}

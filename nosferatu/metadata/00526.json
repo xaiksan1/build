@@ -1,0 +1,37 @@
+{
+  "name": "Agent Plasma Oracle of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with resizeElements visualization, session_permanent routing, and environment_variable_extract analysis.",
+  "image": "./images/00526.png",
+  "external_url": "https://nosferatu-arena.com/agent/526",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 77
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_022",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 526
+  }
+}

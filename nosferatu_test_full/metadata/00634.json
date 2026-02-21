@@ -1,0 +1,37 @@
+{
+  "name": "Agent Iron Stalker Core",
+  "description": "Executes silent operations in the digital shadows. Specialized in Decryption operations.",
+  "image": "./images/00634.png",
+  "external_url": "https://nosferatu-arena.com/agent/634",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Decryption"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 94
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-0634",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 634
+  }
+}

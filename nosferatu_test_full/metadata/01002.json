@@ -1,0 +1,37 @@
+{
+  "name": "Agent Night Oracle Fog",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Stealth operations.",
+  "image": "./images/01002.png",
+  "external_url": "https://nosferatu-arena.com/agent/1002",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Stealth"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 91
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 81
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 81
+    }
+  ],
+  "properties": {
+    "method_id": "COMMON-1002",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1002
+  }
+}

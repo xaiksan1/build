@@ -1,0 +1,37 @@
+{
+  "name": "Agent Kinetic Engine of First Principles Analysis",
+  "description": "Rebuild solutions from fundamental truths for innovation. Enhanced with createCircleElement visualization, Request routing, and commit_history_ingest analysis.",
+  "image": "./images/00558.png",
+  "external_url": "https://nosferatu-arena.com/agent/558",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 94
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 95
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 89
+    }
+  ],
+  "properties": {
+    "method_id": "COR001_EXP_054",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 558
+  }
+}

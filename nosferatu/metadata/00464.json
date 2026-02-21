@@ -1,0 +1,37 @@
+{
+  "name": "Agent Solar Scribe of Graph of Thoughts",
+  "description": "Model reasoning as a network to reveal hidden relationships. Enhanced with changeElementStyle visualization, route routing, and auth_aware_ingest analysis.",
+  "image": "./images/00464.png",
+  "external_url": "https://nosferatu-arena.com/agent/464",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 75
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 93
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 95
+    }
+  ],
+  "properties": {
+    "method_id": "REA002_EXP_212",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 464
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Agent Gothic Sentinel Protocol",
+  "description": "Strikes with the precision of a compiled binary. Specialized in Holding operations.",
+  "image": "01062.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 88
+    }
+  ]
+}

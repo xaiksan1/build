@@ -1,0 +1,37 @@
+{
+  "name": "Agent GitIngest-clone_repo",
+  "description": "Clone un d\u00e9p\u00f4t Git localement en se basant sur une configuration fournie, g\u00e9rant l'authentification et les op\u00e9rations post-clone.",
+  "image": "./images/00845.png",
+  "external_url": "https://nosferatu-arena.com/agent/845",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "[\"ingest\""
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "[\"ingest\""
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 89
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 94
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 94
+    }
+  ],
+  "properties": {
+    "method_id": "d4bd7d7d-7ebc-4d9e-8c63-c2bd94410928",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 845
+  }
+}

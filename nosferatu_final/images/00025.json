@@ -1,0 +1,19 @@
+{
+  "name": "Agent Occam's Razor Application",
+  "description": "Find the simplest sufficient explanation by eliminating unnecessary complexity - essential for debugging and theory selection",
+  "image": "00025.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 85
+    }
+  ]
+}

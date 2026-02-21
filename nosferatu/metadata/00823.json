@@ -1,0 +1,37 @@
+{
+  "name": "Agent Quantum Phantom of Critique and Refine",
+  "description": "Systematic review and improvement of drafts. Enhanced with createRectangleElement visualization, g routing, and breaking_change_detect analysis.",
+  "image": "./images/00823.png",
+  "external_url": "https://nosferatu-arena.com/agent/823",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "core"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "core"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 73
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 95
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 93
+    }
+  ],
+  "properties": {
+    "method_id": "COR002_EXP_067",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 823
+  }
+}

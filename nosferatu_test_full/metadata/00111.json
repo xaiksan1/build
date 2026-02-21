@@ -1,0 +1,37 @@
+{
+  "name": "Agent Ghost Knight Rain",
+  "description": "Guards the ancient protocols of the genesis block. Specialized in Trading operations.",
+  "image": "./images/00111.png",
+  "external_url": "https://nosferatu-arena.com/agent/111",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "Trading"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 73
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 88
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 88
+    }
+  ],
+  "properties": {
+    "method_id": "EPIC-0111",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 111
+  }
+}

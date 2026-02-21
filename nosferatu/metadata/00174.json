@@ -1,0 +1,37 @@
+{
+  "name": "Agent Neural Angel of Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems. Enhanced with createCircleElement visualization, request_context routing, and complexity_analysis analysis.",
+  "image": "./images/00174.png",
+  "external_url": "https://nosferatu-arena.com/agent/174",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 87
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 92
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    }
+  ],
+  "properties": {
+    "method_id": "REA001_EXP_174",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 174
+  }
+}

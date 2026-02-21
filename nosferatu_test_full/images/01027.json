@@ -1,0 +1,19 @@
+{
+  "name": "Agent Crimson Ronin Data",
+  "description": "Observes the multiverse through quantum entanglement. Specialized in Forging operations.",
+  "image": "01027.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Glyph",
+      "value": ""
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 91
+    }
+  ]
+}

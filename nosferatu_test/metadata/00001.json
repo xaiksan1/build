@@ -1,0 +1,37 @@
+{
+  "name": "Agent Tree of Thoughts",
+  "description": "Explore multiple reasoning paths and select the best for complex problems",
+  "image": "./images/00001.png",
+  "external_url": "https://nosferatu-arena.com/agent/1",
+  "attributes": [
+    {
+      "trait_type": "Title",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Power Type",
+      "value": "reasoning"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 91
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 91
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 91
+    }
+  ],
+  "properties": {
+    "method_id": "0ea4bf59-5bf6-4dfa-8fe6-31105f49c513",
+    "collection": "SUPER-AGENTS NOSFERATU",
+    "edition": 1
+  }
+}
